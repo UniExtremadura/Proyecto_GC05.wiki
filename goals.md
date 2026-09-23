@@ -1,0 +1,1 @@
+Parte de objetivos
