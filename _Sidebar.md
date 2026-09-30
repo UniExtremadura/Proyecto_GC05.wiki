@@ -10,6 +10,7 @@
 ## Producto
 * [[mission|Misión del Producto]]
 * [[goals|Objetivos y Alcance]]
+[[Visión y Backlog|Vision y Backlog del Producto]]
 
 ## Seguimiento
 * [[Actas de Reunión|06. Actas de Reuniones]]
