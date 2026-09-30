@@ -11,5 +11,5 @@
 * [[mission|Misión del Producto]]
 * [[goals|Objetivos y Alcance]]
 
-## ## Seguimiento
+## Seguimiento
 * [[Actas de Reunión|06. Actas de Reuniones]]
