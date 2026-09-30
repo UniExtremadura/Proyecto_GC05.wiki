@@ -1,4 +1,4 @@
-# Lost&Found UEx — Goals
+# Lost&Found UEx - Goals
 
 ## 1. Objetivos
 
