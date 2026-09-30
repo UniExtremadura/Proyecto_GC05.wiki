@@ -1,4 +1,4 @@
-# Lost&Found UEx — Misión del producto
+# Lost&Found UEx - Misión del producto
 
 ## Idea del producto
 
