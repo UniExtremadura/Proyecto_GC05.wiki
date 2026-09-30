@@ -112,25 +112,7 @@ El sistema utilizará un conjunto controlado de objetos, usuarios y operaciones 
  
 Cada cambio de estado genera un evento de historial con fecha, usuario y motivo.
  
-## 5. Exclusiones
- 
-Quedan expresamente fuera del alcance del proyecto:
- 
-- EX-01: Integración directa con sistemas internos de la Universidad de Extremadura.
-- EX-02: Verificación oficial de la condición de estudiante o trabajador de la UEx.
-- EX-03: Acceso a bases de datos reales de objetos perdidos de la UEx.
-- EX-04: Uso de datos personales reales durante el desarrollo y las pruebas.
-- EX-05: Gestión de pagos o cualquier operación económica.
-- EX-06: Envío de objetos mediante servicios de mensajería o transporte.
-- EX-07: Desarrollo de una aplicación móvil nativa independiente.
-- EX-08: Reconocimiento automático de objetos mediante inteligencia artificial, incluido el emparejamiento automático entre objetos perdidos y encontrados.
-- EX-09: Integración con sistemas físicos de control de acceso, cámaras o dispositivos de seguimiento.
-- EX-10: Notificaciones fuera de la aplicación (correo electrónico, SMS o llamadas telefónicas).
-- EX-11: Borrado de objetos o solicitudes; se sustituye por estados de cierre para preservar la trazabilidad.
-- EX-12: Responsables asignados por centro o ubicación; en esta versión un responsable gestiona todas las ubicaciones.
-Estas exclusiones permiten mantener el producto dentro del alcance establecido para el periodo de desarrollo.
- 
-## 6. Supuestos
+## 5. Supuestos
  
 El proyecto se desarrolla bajo los siguientes supuestos:
  
@@ -143,7 +125,7 @@ El proyecto se desarrolla bajo los siguientes supuestos:
 - A-07: Los datos empleados durante el desarrollo, las pruebas y la demostración serán ficticios o sintéticos.
 - A-08: La integración con un proveedor de autenticación externo será suficiente para demostrar el proceso de identificación de usuarios.
 - A-09: Quien encuentra un objeto lo deposita en el punto de entrega indicado al registrarlo.
-## 7. Restricciones
+## 6. Restricciones
  
 El proyecto deberá respetar las siguientes condiciones:
  
@@ -158,7 +140,7 @@ El proyecto deberá respetar las siguientes condiciones:
 - R-09: Las funcionalidades principales deberán poder ser verificadas mediante pruebas.
 - R-10: El proyecto deberá respetar las tecnologías y convenciones aprobadas para la asignatura.
 - R-11: Los rasgos identificativos de un objeto encontrado solo serán visibles para responsables y administradores, tanto en la interfaz como en las respuestas de la API.
-## 8. Trazabilidad
+## 7. Trazabilidad
  
 La trazabilidad del proyecto seguirá la siguiente cadena:
  
@@ -179,7 +161,7 @@ Cada épica y funcionalidad deberá contribuir al menos a uno de los objetivos d
  
 Una funcionalidad que no contribuya a ningún objetivo se considerará fuera del alcance hasta que se apruebe explícitamente un cambio en goals.md.
  
-## 9. Gestión de cambios
+## 8. Gestión de cambios
  
 Cualquier modificación de un objetivo, indicador, alcance, exclusión, supuesto o restricción deberá:
  
@@ -190,7 +172,7 @@ Cualquier modificación de un objetivo, indicador, alcance, exclusión, supuesto
 - Evaluar su impacto sobre el plazo, la capacidad y el coste.
 - Revisar las especificaciones, el backlog, la planificación y las tareas afectadas.
 - Actualizar las referencias afectadas para mantener la trazabilidad.
-## 10. Registro de decisiones y cambios
+## 9. Registro de decisiones y cambios
  
 | ID | Fecha | Decisión | Apartados afectados |
 | --- | --- | --- | --- |
