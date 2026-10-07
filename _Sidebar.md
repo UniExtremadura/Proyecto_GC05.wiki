@@ -12,5 +12,9 @@
 * [[goals|Objetivos y Alcance]]
 * [[Visión y Backlog|Vision y Backlog del Producto]]
 
+## Calidad
+* [[Definition of Ready|Definition of Ready]]
+* [[Definition of Done|Definition of Done]]
+
 ## Seguimiento
 * [[Actas de Reunión|06. Actas de Reuniones]]
