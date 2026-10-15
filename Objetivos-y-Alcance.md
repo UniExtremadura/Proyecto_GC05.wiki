@@ -1,189 +1,317 @@
+# Lost&Found UEx — Objetivos, alcance y trazabilidad
+
 ## 1. Objetivos
- 
-Los objetivos del proyecto concretan los resultados que Lost&Found UEx debe alcanzar durante el periodo de desarrollo. Estos objetivos deben ser medibles, alcanzables y estar directamente relacionados con la misión del producto.
- 
+
+Los objetivos del proyecto concretan los resultados que Lost&Found UEx debe alcanzar durante el desarrollo. Estos objetivos están directamente relacionados con la misión del producto y permiten evaluar el valor aportado por las distintas funcionalidades.
+
 | ID | Objetivo | Resultado esperado |
 | --- | --- | --- |
-| G-01 | Registro y consulta de objetos | El usuario puede registrar un objeto perdido o encontrado y consultar los objetos disponibles mediante un recorrido sencillo y comprensible. |
-| G-02 | Recuperación de objetos | El usuario puede solicitar la recuperación de un objeto encontrado y el responsable puede revisar la solicitud y gestionar su devolución. |
-| G-03 | Trazabilidad y confianza | El sistema mantiene información clara sobre el estado de cada objeto y de sus solicitudes de recuperación. |
-| G-04 | Acceso controlado | Los usuarios pueden identificarse mediante un proveedor de autenticación externo y las operaciones disponibles se adaptan a su rol dentro del sistema. |
-| G-05 | Incremento revisable | Una persona que no haya participado en el desarrollo puede instalar, ejecutar y evaluar el producto siguiendo la documentación proporcionada. |
- 
+| G-01 | Gestión de objetos encontrados | Los Conserjes pueden registrar, consultar y gestionar objetos encontrados en la facultad que tienen asignada. |
+| G-02 | Búsqueda de objetos perdidos | Los Usuarios pueden describir un objeto perdido y consultar hallazgos que puedan coincidir con la información proporcionada. |
+| G-03 | Recuperación validada | Los Usuarios pueden solicitar la recuperación de un hallazgo aportando información que permita demostrar la propiedad y los Conserjes pueden validar o rechazar la solicitud. |
+| G-04 | Avisos de pérdidas | Los Usuarios pueden publicar y consultar avisos sobre objetos perdidos mediante un feed independiente del flujo de hallazgos de Conserjería. |
+| G-05 | Acceso y administración controlados | El sistema diferencia los roles Usuario, Conserje y Administrador y limita las operaciones según el rol y, cuando corresponda, la facultad asignada. |
+| G-06 | Producto revisable | Una persona que no haya participado en el desarrollo puede instalar, ejecutar y evaluar el producto siguiendo la documentación proporcionada. |
+
+---
+
 ## 2. Indicadores de éxito
- 
+
 Los indicadores permiten comprobar objetivamente si los objetivos definidos se han alcanzado.
- 
+
 | ID | Objetivo | Indicador | Meta |
 | --- | --- | --- | --- |
-| M-01 | G-01 | Usuarios que completan el registro de un objeto | Al menos 4 de 5 participantes completan el proceso sin ayuda y en menos de 5 minutos. |
-| M-02 | G-01 | Usuarios que encuentran un objeto mediante búsqueda | Al menos 4 de 5 participantes localizan correctamente un objeto concreto mediante los filtros disponibles. |
-| M-03 | G-02 | Usuarios que completan una solicitud de recuperación | Al menos 4 de 5 participantes completan correctamente una reclamación sin ayuda. |
-| M-04 | G-03 | Estados correctamente reflejados | El 100 % de los objetos y solicitudes utilizados en las pruebas muestran correctamente su estado actual y su historial de cambios. |
-| M-05 | G-04 | Acceso y autorización | El 100 % de las pruebas definidas para autenticación y autorización producen el comportamiento esperado. |
-| M-06 | G-05 | Instalación y ejecución | Una persona que no haya implementado el producto puede seguir la documentación y ejecutar el sistema sin intervenciones no documentadas. |
-| M-07 | Todos | Defectos bloqueantes | No existe ningún defecto bloqueante abierto durante la revisión final. |
- 
+| M-01 | G-01 | Publicación de hallazgos | Un Conserje puede registrar y gestionar un objeto encontrado asociado a su facultad. |
+| M-02 | G-02 | Búsqueda por facultad o centro | Un Usuario puede describir una pérdida y consultar los hallazgos coincidentes del centro indicado. |
+| M-03 | G-03 | Solicitud de recuperación | Una solicitud válida queda Pendiente, puede ser revisada por el Conserje correspondiente y genera un aviso tras su validación o rechazo. |
+| M-04 | G-04 | Feed de pérdidas | Un Usuario puede publicar y consultar avisos de pérdidas sin mezclarlos con los hallazgos de Conserjería. |
+| M-05 | G-05 | Roles y alcance | Usuario, Conserje y Administrador solo pueden ejecutar las operaciones permitidas para su rol y ámbito. |
+| M-06 | G-06 | Producto ejecutable | Una persona externa puede instalar y ejecutar el producto siguiendo la documentación proporcionada. |
+| M-07 | Todos | Revisión final | No existen defectos bloqueantes abiertos al finalizar la revisión del producto. |
+
+---
+
 ## 3. Stakeholders
- 
+
 | ID | Stakeholder | Interés | Influencia | Estrategia |
 | --- | --- | --- | --- | --- |
-| SH-01 | Estudiantes y personal UEx (Usuario) | Recuperar objetos rápido y con confianza | Media | Pruebas de usabilidad M-01 a M-03 con 5 participantes |
-| SH-02 | Personal de conserjería (Responsable) | Menos consultas presenciales y control de devoluciones | Alta | Validar el flujo de reclamación en cada Sprint Review |
-| SH-03 | Administrador de la aplicación | Mantener categorías, ubicaciones y roles sin tocar código | Baja | Mantener informado; alcance S-06 |
-| SH-04 | Cliente simulado (conserjerías UEx) | Servicio centralizado y trazable | Alta | Aprueba cambios de alcance; revisión al final de cada release |
-| SH-05 | Profesorado de GPS | Línea base realista, trazabilidad y calidad | Muy alta | Gestionar de cerca: hitos H1–H4 y entregas |
-| SH-06 | Equipo de desarrollo | Alcance estable y bien especificado | Alta | Refinamiento semanal del backlog |
-| SH-07 | Revisor externo (M-06) | Instalar y evaluar sin ayuda | Media | Documentación de instalación en la release 3 |
-| SH-08 | Protección de datos UEx | Ningún dato personal real | Media | Cumplir R-03 y A-07 con datos sintéticos |
- 
-## 4. Alcance incluido
- 
-El proyecto incluye las funcionalidades necesarias para proporcionar un recorrido completo de registro, búsqueda y recuperación de objetos perdidos.
- 
-### S-01 — Autenticación
- 
-- Inicio de sesión mediante un proveedor externo de autenticación.
-- Creación del usuario en el sistema tras el primer acceso, con rol *Usuario* por defecto.
-- Cierre de sesión.
-- Identificación del usuario durante sus operaciones.
-- Gestión de roles básicos: Usuario, Responsable y Administrador.
-### S-02 — Gestión de objetos
- 
-Los usuarios podrán:
- 
-- Registrar un objeto perdido (aviso de pérdida).
-- Registrar un objeto encontrado.
-- Introducir información descriptiva del objeto, separando la descripción pública de los rasgos identificativos ocultos.
-- Indicar una ubicación y fecha asociadas.
-- Indicar el punto de entrega donde se deposita un objeto encontrado.
-- Consultar el detalle de un objeto.
-- Consultar sus propios objetos registrados.
-- Editar un objeto propio mientras no tenga solicitudes de recuperación.
-- Cerrar un aviso de pérdida propio.
-### S-03 — Búsqueda y consulta
- 
+| SH-01 | Estudiantes y personal UEx (Usuario) | Comunicar pérdidas y recuperar objetos de forma segura | Media | Validar los flujos de búsqueda, solicitudes y avisos de pérdida. |
+| SH-02 | Personal de conserjería (Conserje) | Registrar hallazgos y gestionar solicitudes de recuperación | Alta | Validar los flujos de gestión de hallazgos y recuperación por facultad. |
+| SH-03 | Administrador de la aplicación | Mantener usuarios, roles y configuración común | Alta | Validar las operaciones administrativas y de configuración. |
+| SH-04 | Profesorado de GPS | Trazabilidad, alcance y calidad del producto | Muy alta | Revisar hitos, entregas y evidencias del proyecto. |
+| SH-05 | Equipo de desarrollo | Alcance estable y requisitos verificables | Alta | Refinar el backlog y mantener la coherencia entre los artefactos. |
+| SH-06 | Protección de datos UEx | Uso controlado de datos personales | Media | Utilizar datos ficticios o sintéticos durante desarrollo, pruebas y demostración. |
+
+---
+
+## 4. Roles y permisos
+
+El sistema tendrá exactamente tres roles:
+
+| Rol | Ámbito | Permisos principales |
+| --- | --- | --- |
+| Usuario | Cuenta propia | Buscar hallazgos, solicitar recuperaciones, publicar avisos de pérdidas y consultar su historial. |
+| Conserje | Una facultad asignada | Publicar y gestionar hallazgos de su facultad, revisar solicitudes de recuperación asociadas y gestionar su resolución. |
+| Administrador | Sistema completo | Gestionar cuentas, roles, facultades, centros, categorías, asignaciones de Conserjes y auditoría administrativa. |
+
+### Reglas generales
+
+- Una cuenta nueva recibe el rol `Usuario`.
+- Un Administrador asigna cada Conserje a una facultad concreta.
+- Un Conserje solo puede crear, editar, retirar o marcar como Devuelto información vinculada a su facultad asignada.
+- Un Conserje solo puede revisar y decidir solicitudes de recuperación asociadas a su facultad.
+- Un Usuario no puede publicar objetos encontrados ni validar solicitudes de recuperación.
+- Un Administrador puede gestionar la configuración y los permisos del sistema, pero no sustituye al Conserje en la validación ordinaria de solicitudes salvo que exista una operación de soporte expresamente definida.
+
+---
+
+## 5. Alcance incluido
+
+### S-01 — Gestión de cuenta y autenticación
+
 El sistema permitirá:
- 
-- Consultar objetos registrados.
-- Buscar por texto.
-- Filtrar por categoría.
-- Filtrar por ubicación.
-- Filtrar por estado.
-- Consultar la información pública asociada a un objeto. La información pública incluye categoría, ubicación, fecha y descripción genérica; los rasgos identificativos no son públicos.
-### S-04 — Reclamación de objetos
- 
-Los usuarios podrán:
- 
-- Solicitar la recuperación de un objeto encontrado.
-- Proporcionar información adicional para demostrar que el objeto les pertenece.
+
+- Registro de cuentas mediante correo electrónico y contraseña.
+- Inicio de sesión.
+- Cierre de sesión.
+- Recuperación de contraseña.
+- Cambio de contraseña desde el perfil.
+- Consulta y edición del perfil propio.
+- Gestión de los roles Usuario, Conserje y Administrador.
+- Inicio de sesión mediante OAuth como capacidad alternativa de prioridad `Could`.
+
+### S-02 — Gestión de hallazgos por Conserjería
+
+Los Conserjes podrán:
+
+- Publicar objetos encontrados únicamente en su facultad asignada.
+- Registrar categoría, descripción, fecha, ubicación o centro y punto de entrega cuando proceda.
+- Añadir imágenes cuando corresponda.
+- Añadir rasgos identificativos privados para facilitar la validación de una recuperación.
+- Consultar y editar sus propios hallazgos.
+- Marcar un hallazgo como `Devuelto`.
+- Retirar un hallazgo, pasando a estado `Retirado`.
+
+Los Usuarios podrán consultar los hallazgos activos, pero no crear ni modificar publicaciones de hallazgos.
+
+### S-03 — Búsqueda guiada de objetos perdidos
+
+Los Usuarios podrán:
+
+- Indicar la categoría y descripción básica del objeto perdido.
+- Seleccionar la facultad o centro donde se produjo la pérdida.
+- Consultar un listado de hallazgos activos.
+- Consultar el detalle público de los hallazgos.
+- Utilizar la información pública disponible para localizar posibles coincidencias.
+- Iniciar una solicitud de recuperación desde un hallazgo compatible.
+
+La búsqueda se basa en la información proporcionada por el Usuario y no modifica automáticamente los hallazgos.
+
+### S-04 — Solicitud y validación de recuperación
+
+Los Usuarios podrán:
+
+- Solicitar la recuperación de un hallazgo activo.
+- Aportar información adicional para demostrar la propiedad.
 - Consultar el estado de sus solicitudes.
-- Recibir un aviso dentro de la aplicación cuando cambie el estado de una solicitud.
-- Cancelar una solicitud propia mientras siga pendiente.
-### S-05 — Gestión de reclamaciones
- 
-Los usuarios con permisos de responsable podrán:
- 
-- Confirmar la recepción de un objeto encontrado en su punto de entrega.
-- Consultar las solicitudes pendientes.
-- Revisar la información proporcionada por el reclamante junto a los rasgos ocultos del objeto.
-- Aprobar o rechazar una solicitud indicando un motivo.
-- Marcar un objeto como devuelto.
-- Consultar el historial asociado a la gestión.
-### S-06 — Gestión administrativa
- 
-Los usuarios con permisos administrativos podrán:
- 
-- Gestionar las categorías disponibles.
-- Gestionar las ubicaciones y puntos de entrega utilizados por el sistema.
-- Asignar y retirar el rol Responsable.
-- Consultar la información necesaria para mantener el funcionamiento de la aplicación.
-### S-07 — Datos de demostración
- 
-El sistema utilizará un conjunto controlado de objetos, usuarios y operaciones ficticias para permitir la demostración y evaluación del producto.
- 
-### Estados del sistema
- 
-| Elemento | Estados |
+- Consultar el resultado de la revisión.
+- Recibir un aviso cuando el Conserje valide o rechace la solicitud.
+
+Los Conserjes podrán:
+
+- Consultar las solicitudes pendientes asociadas a su facultad.
+- Revisar la información aportada por el Usuario.
+- Validar o rechazar una solicitud.
+- Indicar un motivo de rechazo o instrucciones de recogida cuando corresponda.
+- Generar un aviso dirigido al Usuario tras la decisión.
+
+La aplicación registra la decisión y mantiene la trazabilidad, pero no certifica jurídicamente la propiedad ni gestiona directamente la entrega física.
+
+### S-05 — Feed independiente de pérdidas
+
+Los Usuarios podrán:
+
+- Publicar avisos sobre objetos perdidos.
+- Incluir descripción, categoría, facultad o centro y fecha aproximada.
+- Añadir información de contacto autorizada cuando proceda.
+- Añadir información privada que no será visible públicamente.
+- Consultar los avisos activos de otros Usuarios.
+- Buscar y filtrar avisos.
+- Editar sus propios avisos mientras permanezcan activos.
+- Cerrar sus propios avisos.
+
+Los avisos de pérdidas:
+
+- No son hallazgos registrados por Conserjería.
+- No generan automáticamente solicitudes de recuperación.
+- No generan coincidencias automáticas con hallazgos.
+- Mantienen su propio estado e historial.
+- Dejan de aparecer en el feed activo cuando pasan a estado `Cerrado`.
+
+### S-06 — Administración
+
+Los Administradores podrán:
+
+- Gestionar las cuentas de usuario.
+- Activar y desactivar cuentas.
+- Conceder y revocar roles administrativos y de Conserje.
+- Crear, editar, activar y desactivar facultades.
+- Crear, editar, activar y desactivar centros.
+- Crear, editar, activar y desactivar categorías.
+- Asignar Conserjes a facultades.
+- Consultar la auditoría de cambios administrativos.
+- Mantener la configuración común utilizada por los diferentes flujos de la aplicación.
+
+### S-07 — Producto revisable
+
+El producto incluirá:
+
+- Datos de demostración ficticios de los tres roles.
+- Facultades y centros de prueba.
+- Categorías y configuraciones necesarias para los flujos principales.
+- Hallazgos y avisos de pérdidas en estados representativos.
+- Solicitudes de recuperación en diferentes estados.
+- Documentación de instalación y ejecución.
+- Pruebas de los flujos principales y de los permisos asociados a cada rol.
+
+---
+
+## 6. Estados del sistema
+
+| Elemento | Estados y transiciones |
 | --- | --- |
-| Objeto encontrado | Pendiente de entrega → Disponible → En reclamación → Devuelto |
-| Aviso de pérdida | Activo → Cerrado |
-| Solicitud de recuperación | Pendiente → Aprobada / Rechazada; Cancelada si el reclamante la retira antes de su revisión |
- 
-Cada cambio de estado genera un evento de historial con fecha, usuario y motivo.
- 
-## 5. Supuestos
- 
-El proyecto se desarrolla bajo los siguientes supuestos:
- 
-- A-01: Los usuarios dispondrán de conexión a Internet para utilizar la aplicación.
-- A-02: El proveedor externo de autenticación utilizado estará disponible durante las pruebas.
-- A-03: Los usuarios proporcionarán información suficiente para describir los objetos registrados.
-- A-04: Las ubicaciones y puntos de entrega utilizados por el sistema serán previamente conocidos y estarán representados mediante un conjunto controlado de datos.
-- A-05: Las operaciones de entrega y devolución física de los objetos se realizarán fuera del sistema.
-- A-06: El sistema se utilizará como herramienta de gestión y coordinación y no como mecanismo oficial de custodia de objetos.
-- A-07: Los datos empleados durante el desarrollo, las pruebas y la demostración serán ficticios o sintéticos.
-- A-08: La integración con un proveedor de autenticación externo será suficiente para demostrar el proceso de identificación de usuarios.
-- A-09: Quien encuentra un objeto lo deposita en el punto de entrega indicado al registrarlo.
-## 6. Restricciones
- 
-El proyecto deberá respetar las siguientes condiciones:
- 
-- R-01: El desarrollo deberá completarse dentro del periodo de ejecución establecido para el proyecto.
+| Hallazgo de Conserjería | `Activo → Devuelto` o `Activo → Retirado` |
+| Solicitud de recuperación | `Pendiente → Validada` o `Pendiente → Rechazada` |
+| Aviso de pérdida | `Activo → Cerrado` |
+| Cuenta de usuario | `Activa → Desactivada` |
+| Elemento de configuración | `Activo ↔ Inactivo` |
+| Aviso de decisión | `Emitido` |
+| Reporte de publicación | `Pendiente` |
+
+### Reglas de transición
+
+- Solo un Conserje asignado a la facultad del hallazgo puede editarlo, retirarlo o marcarlo como `Devuelto`.
+- Solo un Conserje asignado a la facultad del hallazgo puede revisar, validar o rechazar su solicitud de recuperación.
+- Una solicitud `Validada` o `Rechazada` no vuelve a `Pendiente`.
+- Un Usuario solo puede editar o cerrar sus propios avisos de pérdida.
+- Un aviso de pérdida `Cerrado` no aparece en los listados activos.
+- Los estados finales conservan la información histórica necesaria para mantener la trazabilidad.
+- Los cambios de estado registran fecha, actor y motivo cuando corresponda.
+- Una cuenta desactivada no puede iniciar sesión ni realizar operaciones.
+- La desactivación de elementos de configuración no elimina la información histórica que los referencia.
+
+---
+
+## 7. Plan de ejecución en seis iteraciones
+
+| Iteración | Objetivo principal | Alcance |
+| --- | --- | --- |
+| IT-01 | Cuenta, identidad y operaciones básicas | S-01; parte de EP-001 |
+| IT-02 | Autenticación avanzada y publicación de hallazgos | S-01 y S-02; EP-001 y parte de EP-002 |
+| IT-03 | Exploración de hallazgos y avisos de pérdidas | S-02 y S-05; EP-002 y EP-003 |
+| IT-04 | Búsqueda, gestión de pérdidas y comienzo de administración | S-05 y parte de S-06; EP-003 y EP-005 |
+| IT-05 | Recuperación y administración | S-04 y S-06; EP-002, EP-004 y EP-005 |
+| IT-06 | Trazabilidad, auditoría e integración final | S-04, S-06 y S-07; EP-004 y EP-005 |
+
+### Distribución de historias por iteración
+
+La capacidad efectiva disponible se considera de 40 h-p por iteración. Las historias se distribuyen respetando sus predecesoras y procurando equilibrar la carga.
+
+| Iteración | Historias | Carga estimada |
+| --- | --- | ---: |
+| IT-01 | US-001, US-002, US-003, US-005 | 25 h-p |
+| IT-02 | US-004, US-006, US-007, US-009 | 35 h-p |
+| IT-03 | US-010, US-011, US-013, US-014 | 31 h-p |
+| IT-04 | US-015, US-016, US-017, US-018, US-019, US-023 | 35 h-p |
+| IT-05 | US-012, US-020, US-024, US-025 | 34 h-p |
+| IT-06 | US-021, US-022, US-026 | 18 h-p |
+
+La carga máxima prevista es de 35 h-p en una iteración, por debajo de la capacidad efectiva de 40 h-p.
+
+La suma de las estimaciones visibles de las historias es de 178 h-p. Las estimaciones agregadas de las épicas pueden incluir trabajo técnico transversal no desglosado directamente en historias.
+
+Las historias no se consideran completas hasta cumplir la Definition of Done, sus criterios de aceptación y las restricciones aplicables.
+
+---
+
+## 8. Supuestos
+
+- A-01: Los Usuarios y Conserjes dispondrán de conexión a Internet.
+- A-02: Cada Conserje tendrá una facultad asignada por un Administrador antes de publicar o gestionar operaciones.
+- A-03: Las facultades y centros utilizados durante las pruebas estarán previamente definidos.
+- A-04: Los Conserjes podrán consultar la información necesaria para gestionar los objetos depositados en su facultad.
+- A-05: La entrega física se realizará fuera de la aplicación siguiendo las instrucciones del Conserje.
+- A-06: Los datos de desarrollo, pruebas y demostración serán ficticios o sintéticos.
+- A-07: Los avisos de pérdidas constituyen un canal independiente de los hallazgos de Conserjería.
+- A-08: El proveedor externo de autenticación utilizado estará disponible durante las pruebas del flujo OAuth cuando dicha funcionalidad se implemente.
+- A-09: Las configuraciones de facultades, centros y categorías estarán disponibles antes de utilizarse en los flujos correspondientes.
+
+---
+
+## 9. Restricciones
+
+- R-01: El proyecto deberá completarse dentro del periodo de ejecución establecido.
 - R-02: El producto deberá mantenerse dentro del alcance definido en este documento.
-- R-03: No se utilizarán datos personales reales durante el desarrollo, las pruebas ni la demostración.
-- R-04: Las entradas proporcionadas por los usuarios deberán validarse antes de ser procesadas.
-- R-05: Las operaciones deberán respetar los permisos asociados al rol del usuario.
-- R-06: Las credenciales de los usuarios no serán almacenadas directamente por la aplicación cuando se utilice autenticación mediante un proveedor externo.
-- R-07: El sistema deberá mantener la trazabilidad del estado de los objetos y de las solicitudes de recuperación.
-- R-08: La aplicación deberá proporcionar mensajes comprensibles ante errores y operaciones no permitidas.
-- R-09: Las funcionalidades principales deberán poder ser verificadas mediante pruebas.
-- R-10: El proyecto deberá respetar las tecnologías y convenciones aprobadas para la asignatura.
-- R-11: Los rasgos identificativos de un objeto encontrado solo serán visibles para responsables y administradores, tanto en la interfaz como en las respuestas de la API.
-## 7. Trazabilidad
- 
-La trazabilidad del proyecto seguirá la siguiente cadena:
- 
-Misión → objetivos → épicas → historias de usuario → tareas → código y pruebas → evidencias
- 
+- R-03: No se utilizarán datos personales reales durante desarrollo, pruebas ni demostración.
+- R-04: Todas las entradas proporcionadas por los usuarios deberán validarse antes de procesarse.
+- R-05: Las operaciones deberán respetar los permisos asociados al rol y, cuando corresponda, la facultad asignada.
+- R-06: Las credenciales locales se almacenarán únicamente mediante un mecanismo de hash seguro.
+- R-07: La información privada de hallazgos, solicitudes y avisos no será visible en listados públicos.
+- R-08: Las solicitudes de recuperación solo podrán ser revisadas por Conserjes de la facultad correspondiente.
+- R-09: La aplicación mostrará mensajes comprensibles ante errores y operaciones no permitidas.
+- R-10: Las funcionalidades principales deberán poder verificarse mediante pruebas.
+- R-11: Los cambios de estado, decisiones de recuperación y operaciones relevantes deberán conservar trazabilidad.
+- R-12: El feed de pérdidas no podrá modificar ni crear automáticamente hallazgos o solicitudes de recuperación.
+- R-13: Las operaciones administrativas deberán estar restringidas al rol Administrador.
+- R-14: Los cambios de configuración no deberán eliminar ni modificar retroactivamente la información histórica existente.
+
+---
+
+## 10. Trazabilidad
+
+La trazabilidad del proyecto seguirá la cadena:
+
+**Misión → objetivos → épicas → historias de usuario → tareas → código y pruebas → evidencias**
+
 Cada épica y funcionalidad deberá contribuir al menos a uno de los objetivos definidos en este documento.
- 
+
 | Épica | Nombre | Alcance | Objetivos | Indicadores |
 | --- | --- | --- | --- | --- |
-| EP-01 | Autenticación y roles | S-01 | G-04 | M-05 |
-| EP-02 | Registro de objetos | S-02 | G-01 | M-01 |
-| EP-03 | Búsqueda y consulta | S-03 | G-01 | M-02 |
-| EP-04 | Solicitud de recuperación | S-04 | G-02 | M-03 |
-| EP-05 | Gestión de reclamaciones y devoluciones | S-05 | G-02, G-03 | M-03, M-04 |
-| EP-06 | Administración | S-06 | G-04 | M-05 |
-| EP-07 | Trazabilidad e historial | S-05, R-07 | G-03 | M-04 |
-| EP-08 | Producto revisable | S-07, R-08, R-09 | G-05 | M-06, M-07 |
- 
-Una funcionalidad que no contribuya a ningún objetivo se considerará fuera del alcance hasta que se apruebe explícitamente un cambio en goals.md.
- 
-## 8. Gestión de cambios
- 
-Cualquier modificación de un objetivo, indicador, alcance, exclusión, supuesto o restricción deberá:
- 
+| EP-001 | Gestión de cuenta, identidad y perfil | S-01 | G-05 | M-05 |
+| EP-002 | Gestión y exploración de objetos perdidos | S-02, S-03 | G-01, G-02 | M-01, M-02 |
+| EP-003 | Avisos independientes de objetos perdidos | S-05 | G-04 | M-04 |
+| EP-004 | Solicitudes de recuperación y trazabilidad | S-04 | G-03, G-05 | M-03, M-05 |
+| EP-005 | Administración y asignación de facultades | S-06 | G-05, G-06 | M-05 |
+
+S-07 y las condiciones relacionadas con instalación, demostración, pruebas y revisión final se verifican transversalmente, especialmente durante IT-06.
+
+---
+
+## 11. Gestión de cambios
+
+Cualquier modificación de un objetivo, indicador, alcance, rol, estado, supuesto o restricción deberá:
+
 - Ser revisada por el equipo.
-- Ser justificada respecto a las necesidades del producto.
+- Estar justificada respecto a las necesidades del producto.
 - Ser aprobada explícitamente por el Product Owner.
 - Registrar la decisión y su fecha.
-- Evaluar su impacto sobre el plazo, la capacidad y el coste.
-- Revisar las especificaciones, el backlog, la planificación y las tareas afectadas.
-- Actualizar las referencias afectadas para mantener la trazabilidad.
-## 9. Registro de decisiones y cambios
- 
+- Evaluar su impacto sobre plazo, capacidad, coste y trazabilidad.
+- Actualizar las especificaciones, el backlog, la planificación y las tareas afectadas.
+- Actualizar las referencias relacionadas para mantener la coherencia entre los documentos.
+
+---
+
+## 12. Registro de decisiones y cambios
+
 | ID | Fecha | Decisión | Apartados afectados |
 | --- | --- | --- | --- |
-| D-01 | 30/09/2026 | Los rasgos identificativos de los objetos encontrados no son públicos; el reclamante demuestra la propiedad describiéndolos. | S-02, S-03, S-05, R-11 |
-| D-02 | 30/09/2026 | Los avisos de pérdida son públicos y no hay emparejamiento automático. | S-02, EX-08 |
-| D-03 | 30/09/2026 | Quien registra un objeto encontrado indica el punto de entrega; el responsable confirma la recepción. | S-02, S-05, S-06, A-04, A-09 |
-| D-04 | 30/09/2026 | Todo usuario nuevo entra como Usuario; el administrador asigna el rol Responsable, que gestiona todas las ubicaciones. | S-01, S-06, EX-12 |
-| D-05 | 30/09/2026 | Se permiten varias solicitudes por objeto; al aprobar una, las demás se rechazan automáticamente con motivo. | S-05, Estados |
-| D-06 | 30/09/2026 | El autor puede editar su objeto sin solicitudes y cerrar su aviso de pérdida; no existe borrado. | S-02, EX-11 |
-| D-07 | 30/09/2026 | Solo notificaciones dentro de la aplicación. | S-04, EX-10 |
-| D-08 | 30/09/2026 | Cada cambio de estado genera un evento de historial visible para responsables y administradores. | S-05, M-04, Estados |
-| C-01 | 30/09/2026 | Se añade la sección de stakeholders y la tabla de épicas a la trazabilidad. | 3, 8 |
- 
-Impacto: los cambios añaden las historias US-10, US-22, US-24 y US-25 al backlog. Ninguna afecta a la release 1; US-24 y US-25 tienen prioridad Could y pueden salir del alcance si la capacidad no alcanza.
+| D-01 | 30/09/2026 | Los rasgos identificativos de los hallazgos no son públicos y solo están disponibles en operaciones autorizadas. | S-02, S-03, S-04, R-07 |
+| D-02 | 30/09/2026 | Los avisos de pérdidas y los hallazgos de Conserjería son canales diferenciados. | S-02, S-03, S-05, A-07 |
+| D-03 | 14/10/2026 | Se definen tres roles: Usuario, Conserje y Administrador. | S-01, S-06, G-05 |
+| D-04 | 14/10/2026 | Cada Conserje queda asignado a una facultad y solo puede gestionar hallazgos y solicitudes de ese ámbito. | S-02, S-04, S-06, R-05, R-08 |
+| D-05 | 14/10/2026 | Los Usuarios no publican hallazgos; los hallazgos solo pueden ser publicados por Conserjes. | S-02, G-01 |
+| D-06 | 14/10/2026 | La búsqueda de objetos perdidos se realiza mediante información de categoría, descripción y facultad o centro, mostrando posibles coincidencias de hallazgos. | S-03, G-02 |
+| D-07 | 14/10/2026 | La recuperación se solicita mediante un formulario con información justificativa, queda Pendiente y requiere validación de un Conserje antes de emitir el aviso al Usuario. | S-04, G-03 |
+| D-08 | 14/10/2026 | Se elimina el contacto externo como mecanismo de recuperación y se sustituye por solicitudes gestionadas dentro de la aplicación. | S-04, R-08 |
+| D-09 | 14/10/2026 | Los avisos de pérdidas permanecen desacoplados de los hallazgos de Conserjería y no generan coincidencias ni solicitudes automáticamente. | S-05, R-12 |
+| D-10 | 14/10/2026 | Se mantiene una planificación de seis iteraciones; IT-06 queda reservada para integración, demostración, documentación y revisión final transversal. | Plan de ejecución, S-07, G-06 |
