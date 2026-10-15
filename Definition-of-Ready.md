@@ -56,4 +56,3 @@ La Definition of Ready podrá revisarse cuando el equipo detecte que los criteri
 
 Cualquier modificación deberá ser acordada por el equipo y quedar registrada en la documentación del proyecto.
 
-> **Estado:** Borrador pendiente de revisión y aprobación por el equipo.
