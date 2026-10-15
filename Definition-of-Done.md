@@ -50,4 +50,3 @@ La Definition of Done podrá revisarse cuando el equipo detecte que los criterio
 
 Cualquier modificación deberá ser acordada por el equipo y quedar registrada en la documentación del proyecto.
 
-> **Estado:** Borrador pendiente de revisión y aprobación por el equipo.
