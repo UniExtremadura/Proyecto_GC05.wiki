@@ -28,9 +28,10 @@ tarifa/hora = (salario bruto anual × 1,32) / 1.760 h
 - 1,32: cuota patronal de la Seguridad Social, aproximadamente el 32 % sobre el bruto.
 - 1.760 h: horas productivas al año (220 días laborables × 8 h, descontando
   fines de semana, festivos y vacaciones).
-- Salarios: valores de referencia del mercado en Madrid para cada rol.
-  Fuente: [AÑADIR FUENTE CONSULTADA].
-
+- Fuentes salariales: [Tecnoempleo](https://www.tecnoempleo.com/informe-empleo-informatica.php), Informe de Empleo Informática (octubre 2026);
+[Manfred](https://www.getmanfred.com/blog/guia-salarial-2026-salarios-en-tecnologia-espana-manfred), Guía Salarial 2026; 
+[iTalenters](https://www.italenters.com/actualidad/salarios-it/), Guía Salarial IT (otoño 2026).
+Se toman valores de referencia ajustados al perfil junior-medio del equipo.
 | Rol | Salario bruto anual | Coste empresa | Tarifa (€/h) |
 |---|---|---|---|
 | Product Owner | 42.000 € | 55.440 € | 31,50 |
