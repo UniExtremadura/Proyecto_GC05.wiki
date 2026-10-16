@@ -2,8 +2,6 @@
 * [[Home]]
 
 ## Organización
-* [[Empresa y Equipo|01. Ficha de la Empresa y Equipo]]
-* [[Team Charter|02. Team Charter]]
 * [[Constitution|03. Constitution]]
 
 ## Producto
