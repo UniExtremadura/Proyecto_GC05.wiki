@@ -7,7 +7,6 @@
 ## Producto
 * [[mission|Misión del Producto]]
 * [[goals|Objetivos y Alcance]]
-* [[cost|Coste de Producción]]
 
 ## Calidad
 * [[Definition of Ready|Definition of Ready]]
@@ -19,3 +18,6 @@
 * [[EP-003|EP-003 — Avisos independientes de objetos perdidos]]
 * [[EP-004|EP-004 — Solicitudes de recuperación y trazabilidad]]
 * [[EP-005|EP-005 — Administración y asignación de facultades]]
+
+## Coste
+* [[cost|Coste de Producción]]
