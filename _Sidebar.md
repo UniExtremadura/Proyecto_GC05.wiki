@@ -11,7 +11,3 @@
 ## Calidad
 * [[Definition of Ready|Definition of Ready]]
 * [[Definition of Done|Definition of Done]]
-
-## Seguimiento
-* [[Actas de Reunión|06. Actas de Reuniones]]
-* [[Registro de Decisiones]]
