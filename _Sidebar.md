@@ -13,3 +13,8 @@
 * [[Definition of Done|Definition of Done]]
 
 ## Especificaciones
+* [[EP-001|EP-001 — Gestión de cuenta, identidad y perfil]]
+* [[EP-002|EP-002 — Gestión y exploración de objetos perdidos]]
+* [[EP-003|EP-003 — Avisos independientes de objetos perdidos]]
+* [[EP-004|EP-004 — Solicitudes de recuperación y trazabilidad]]
+* [[EP-005|EP-005 — Administración y asignación de facultades]]
