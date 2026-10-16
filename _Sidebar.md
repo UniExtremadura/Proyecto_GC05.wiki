@@ -5,8 +5,8 @@
 * [[Constitution|03. Constitution]]
 
 ## Producto
-* [[mission|Misión del Producto]]
-* [[goals|Objetivos y Alcance]]
+* [[Mision|Misión del Producto]]
+* [[Objetivos|Objetivos y Alcance]]
 
 ## Calidad
 * [[Definition of Ready|Definition of Ready]]
