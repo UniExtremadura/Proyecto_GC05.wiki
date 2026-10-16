@@ -11,3 +11,5 @@
 ## Calidad
 * [[Definition of Ready|Definition of Ready]]
 * [[Definition of Done|Definition of Done]]
+
+## Especificaciones
