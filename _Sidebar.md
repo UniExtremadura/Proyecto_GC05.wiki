@@ -7,6 +7,7 @@
 ## Producto
 * [[mission|Misión del Producto]]
 * [[goals|Objetivos y Alcance]]
+* [[cost|Coste de Producción]]
 
 ## Calidad
 * [[Definition of Ready|Definition of Ready]]
