@@ -52,5 +52,4 @@ Se toman valores de referencia ajustados al perfil junior-medio del equipo.
 | Scrum Master | 44,5 | 30,00 € | 1.335,00 € |
 | **Total US** | **178** | | **5.418,75 €** |
 
-Tareas de gestión (MGT): [COMPLETAR horas y coste]
-Coste total del proyecto (ProjectLibre): [COMPLETAR]
+Coste total del proyecto (ProjectLibre): [5418,75€]
