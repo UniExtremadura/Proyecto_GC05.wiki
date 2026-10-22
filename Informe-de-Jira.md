@@ -51,13 +51,7 @@ Primero el Product Owner cargó el backlog en Jira a partir de lo que ya teníam
 
 ## 4. Análisis de la asignación con los informes de Jira
 
-> [Captura: vista Resumen de Jira, gráfico de carga de trabajo por persona]
-
-> [Captura: Backlog con los sprints IT-01 a IT-06 desplegados y el total de cada uno]
-
-> [Captura: Cronograma con las cinco épicas]
-
-**Carga por sprint.** Según el backlog de Jira, ningún sprint pasa de 35 h-p. Como el equipo tiene una capacidad de 40 h-p por semana, siempre queda algo de margen. Los sprints más cargados son IT-02 e IT-04, con 35 h-p, que es el 87,5 % de la capacidad. IT-06 se queda en 18 h-p a propósito: esa semana la queremos usar también para integrar, hacer pruebas globales, preparar datos de demostración y terminar la documentación.
+**Carga por sprint.** Según el backlog de Jira, ningún sprint pasa de 35 h-p. Como el equipo tiene una capacidad de 40 h-p por semana, siempre queda algo de margen. Los sprints más cargados son IT-02 e IT-04. IT-06 se queda en 18 h-p a propósito: esa semana la queremos usar también para integrar, hacer pruebas globales, preparar datos de demostración y terminar la documentación.
 
 **Carga por responsable.** Las cifras no son iguales para todos, y es normal. Ángel y Raúl llevan las dos épicas más grandes (46 h-p cada una), y son también los que tienen más horas disponibles a la semana (10 h). Luis y Marcos tienen 5 h por semana y llevan épicas más pequeñas (24 y 31 h-p). Además, ser responsable de una épica no significa hacer solo esas horas: según la planificación, el trabajo de cada historia se reparte entre los cinco roles.
 
