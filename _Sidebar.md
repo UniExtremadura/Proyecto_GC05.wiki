@@ -22,6 +22,6 @@
 ## Coste
 * [[cost|Coste de Producción]]
 
-## Seguimiento (Jira)
+## Jira
 * [[Reparto de requisitos|Reparto de requisitos]]
 * [[Informe de Jira|Informe de Jira]]
