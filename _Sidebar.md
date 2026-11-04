@@ -25,3 +25,6 @@
 ## Jira
 * [[Reparto de requisitos|Reparto de requisitos]]
 * [[Informe de Jira|Informe de Jira]]
+
+## Seguimiento
+* [[Actas de Reunión|Actas de Reunión]]
