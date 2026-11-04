@@ -11,7 +11,7 @@ Como usuario de Lost&Found UEx, quiero publicar y consultar avisos sobre objetos
 - **Estimación:** 24 h-p
 - **Incertidumbre:** Media
 - **Predecesoras:** EP-001
-- **Plan inicial:** IT-03
+- **Plan inicial:** IT-03 e IT-04
 
 El feed de pérdidas es independiente del flujo formal de recuperación. Publicar un aviso no crea un hallazgo, no inicia una solicitud de recuperación, no modifica publicaciones de Conserjería y no obliga a ningún Conserje a revisar el aviso.
 
@@ -163,4 +163,4 @@ Como Usuario que ha publicado un aviso de pérdida, quiero cerrarlo cuando recup
 | Información privada | Rasgos identificativos privados y datos de contacto no autorizados |
 | Separación funcional | El aviso no crea hallazgos, solicitudes de recuperación ni validaciones de Conserjería |
 | Restricciones | R-03, R-04, R-05, R-07, R-09, R-11 y R-12 |
-| Decisiones | D-02, D-04, D-09 y D-11 |
+| Decisiones | D-02, D-04 y D-09 |

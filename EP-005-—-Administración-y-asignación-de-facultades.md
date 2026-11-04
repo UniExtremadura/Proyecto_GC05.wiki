@@ -10,8 +10,8 @@ Como Administrador de Lost&Found UEx, quiero gestionar las cuentas, los roles, l
 - **Prioridad:** Must
 - **Estimación:** 31 h-p
 - **Incertidumbre:** Media
-- **Predecesoras:** EP-001, EP-002, EP-003, EP-004
-- **Plan inicial:** IT-05
+- **Predecesoras:** EP-001 (hasta IT-04/IT-05 se usan datos semilla de facultades, categorías y roles; decisión D-13)
+- **Plan inicial:** IT-04, IT-05 e IT-06
 
 La administración diferencia exactamente los roles Usuario, Conserje y Administrador. Cada Conserje debe estar asignado a una facultad concreta y solo puede gestionar hallazgos y solicitudes asociados a ella. La administración no sustituye la validación ordinaria de solicitudes por parte del Conserje correspondiente.
 
@@ -145,4 +145,4 @@ Como Administrador, quiero consultar los cambios administrativos y de permisos, 
 | Estados | Elementos de configuración: `Activo / Inactivo`; cuenta: `Activa / Desactivada`; solicitud: `Pendiente / Validada/Rechazada` |
 | Auditoría | Cambios administrativos y de permisos registrados y consultables en modo lectura |
 | Restricciones | R-03, R-04, R-05, R-07, R-08, R-09 y R-11 |
-| Decisiones | D-04, D-07, D-09 y D-11 |
+| Decisiones | D-04, D-07, D-09 y D-13 |

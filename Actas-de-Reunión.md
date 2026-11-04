@@ -1,5 +1,6 @@
-```markdown
 # Actas de Reunión
+
+> **Nota (04/11/2026):** las fechas de las iteraciones que figuran en las actas 05 y 06 (IT-01 a IT-06 de lunes a viernes, del 26/10 al 04/12) corresponden a la planificación vigente en esa fecha. La planificación definitiva usa sprints de miércoles a miércoles, del 28/10 al 09/12, con las ceremonias Scrum en la clase de prácticas (decisiones D-16 y D-19 en [[Objetivos y Alcance|Objetivos-y-Alcance]]). El cambio se recogerá en el acta de la reunión del 11/11/2026.
 
 ## Reunión 01 — Inicio del proyecto
 
@@ -75,7 +76,7 @@ La próxima reunión ordinaria tendrá lugar el miércoles 07/10/2026, en el hor
 
 ---
 
-# Reunión 02 — Revisión y planificación de requisitos
+## Reunión 02 — Revisión y planificación de requisitos
 
 - **Fecha:** 07/10/2026
 - **Hora:** 17:30 - 19:30
@@ -145,7 +146,7 @@ La próxima reunión ordinaria tendrá lugar el miércoles 14/10/2026, de 17:30 
 
 ---
 
-# Reunión 03 — Revisión del planteamiento y reorganización del proyecto
+## Reunión 03 — Revisión del planteamiento y reorganización del proyecto
 
 - **Fecha:** 14/10/2026
 - **Hora:** 17:30 - 19:30
@@ -220,7 +221,7 @@ La próxima reunión ordinaria tendrá lugar el miércoles 21/10/2026, de 17:30 
 
 ---
 
-# Reunión 04 — Revisión de requisitos y planificación inicial
+## Reunión 04 — Revisión de requisitos y planificación inicial
 
 - **Fecha:** 21/10/2026
 - **Hora:** 17:30 - 19:30
@@ -319,7 +320,7 @@ La próxima reunión ordinaria tendrá lugar el miércoles 28/10/2026, de 17:30 
 
 ---
 
-# Reunión 05 — Planificación definitiva y preparación de Jira
+## Reunión 05 — Planificación definitiva y preparación de Jira
 
 - **Fecha:** 28/10/2026
 - **Hora:** 17:30 - 19:30
@@ -419,7 +420,7 @@ La próxima reunión ordinaria tendrá lugar el miércoles 04/11/2026, de 17:30 
 
 ---
 
-# Reunión 06 — Seguimiento de Jira y revisión de la planificación
+## Reunión 06 — Seguimiento de Jira y revisión de la planificación
 
 - **Fecha:** 04/11/2026
 - **Hora:** 17:30 - 19:30
@@ -510,4 +511,3 @@ Se detectó como principal tarea de mantenimiento la necesidad de mantener sincr
 ### Próxima reunión
 
 La próxima reunión ordinaria tendrá lugar el miércoles 11/11/2026, de 17:30 a 19:30, de forma presencial.
-```
