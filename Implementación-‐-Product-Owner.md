@@ -32,6 +32,8 @@ Las aclaraciones las subo a la especificación de cada historia, en su rama, en 
 
 **Por qué:** 8 caracteres con letra y número es lo que piden casi todas las webs. Es fácil de recordar y ya no vale una contraseña tan simple como "1234". Con los correos, mucha gente usa su correo personal para todo, y si solo dejáramos los de la UEx podríamos dejar fuera a alguien que ha perdido algo en la facultad.
 
+**Una aclaración más (11/11/2026):** al leer el diseño técnico de Ángel (SCRUM-85) vi que quedaba una duda que era mía: si alguien con una cuenta desactivada puede volver a registrarse con el mismo correo. He decidido que **no**. El registro se rechaza y esa persona tiene que pedir al administrador que le reactive la cuenta. Así nunca hay dos cuentas con el mismo correo, y al reactivarla recupera sus publicaciones y su historial, que se conservan al desactivar (US-024). Lo dejé como comentario en SCRUM-35 para que lo viera el equipo, y lo añadiré a la especificación en el commit de validación.
+
 **Qué falta:** validar el registro cuando esté programado y probado.
 
 ### SCRUM-37 · US-002 Inicio de sesión
@@ -116,3 +118,4 @@ A día 11/11/2026, las ramas de la iteración 1 están creadas pero todavía no 
 |---|---|
 | 11/11/2026 | Aclaraciones de US-001, US-005, US-004, US-006, US-007 y US-008 |
 | 11/11/2026 | Subidas las aclaraciones de US-001 (commit de SCRUM-35, 45 min) y US-005 (commit de SCRUM-40, 15 min) a sus ramas. Las dos subtareas quedan En curso hasta que pueda validar. |
+| 11/11/2026 | Decidido qué pasa con el correo de una cuenta desactivada en US-001 (pendiente en el diseño de SCRUM-85). Avisado al equipo con un comentario en SCRUM-35. |
