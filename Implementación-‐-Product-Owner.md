@@ -115,3 +115,4 @@ A día 11/11/2026, las ramas de la iteración 1 están creadas pero todavía no 
 | Fecha | Qué se ha hecho |
 |---|---|
 | 11/11/2026 | Aclaraciones de US-001, US-005, US-004, US-006, US-007 y US-008 |
+| 11/11/2026 | Subidas las aclaraciones de US-001 (commit de SCRUM-35, 45 min) y US-005 (commit de SCRUM-40, 15 min) a sus ramas. Las dos subtareas quedan En curso hasta que pueda validar. |
