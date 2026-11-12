@@ -31,4 +31,5 @@
 
 ## Implementación
 * [[Organización por parejas (IT-01)|Organización por parejas (IT‐01)]]
+* [[Organización por parejas (IT-02)|Organización por parejas (IT‐02)]]
 * [[Product Owner (IT-01 e IT-02)|Implementación ‐ Product Owner]]
