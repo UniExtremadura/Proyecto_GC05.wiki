@@ -19,6 +19,7 @@ Las aclaraciones las subo a la especificación de cada historia, en su rama, en 
 |---|---|---|---|---|
 | SCRUM-35 | US-001 Registro | Aclarar y validar | Hecho | Pendiente |
 | SCRUM-37 | US-002 Inicio de sesión | Validar | No hace falta | Pendiente |
+| SCRUM-182 | US-003 Cierre de sesión | Validar | No hace falta | Pendiente |
 | SCRUM-40 | US-005 Perfil | Aclarar y validar | Hecho | Pendiente |
 | SCRUM-158 | Revisión del sprint IT-01 | Dirigir la reunión | No hace falta | Pendiente |
 
@@ -51,6 +52,12 @@ Esta subtarea es solo de validar, así que de momento no hay nada que hacer. Cua
 **Por qué:** el correo es lo que identifica la cuenta. Se usa para entrar y para recuperar la contraseña, así que si se pudiera cambiar sin más se complicaría mucho. El teléfono lo dejamos en formato español porque la aplicación es para la UEx y casi todo el mundo tendrá un número de aquí.
 
 **Qué falta:** validar el perfil cuando esté terminado.
+
+### SCRUM-182 · US-003 Cierre de sesión
+
+Esta subtarea no estaba en la planificación inicial. Al repasar la iteración 1 vimos que la US-003 solo tenía diseño, pruebas y seguimiento: nadie la programaba y nadie la validaba, así que no se podía terminar. El 12/11/2026 añadimos dos subtareas en Jira: SCRUM-181, para que Marcos la programe, y esta, para validarla yo. Cada una es de media hora, así que la historia pasa de 3 h a 4 h.
+
+Cuando esté programada y probada, comprobaré que después de cerrar sesión no se puede volver a entrar en las zonas privadas sin iniciar sesión otra vez.
 
 ### SCRUM-158 · Revisión del sprint IT-01
 
@@ -119,3 +126,5 @@ A día 11/11/2026, las ramas de la iteración 1 están creadas pero todavía no 
 | 11/11/2026 | Aclaraciones de US-001, US-005, US-004, US-006, US-007 y US-008 |
 | 11/11/2026 | Subidas las aclaraciones de US-001 (commit de SCRUM-35, 45 min) y US-005 (commit de SCRUM-40, 15 min) a sus ramas. Las dos subtareas quedan En curso hasta que pueda validar. |
 | 11/11/2026 | Decidido qué pasa con el correo de una cuenta desactivada en US-001 (pendiente en el diseño de SCRUM-85). Avisado al equipo con un comentario en SCRUM-35. |
+| 12/11/2026 | Revisado el diseño del perfil (SCRUM-93). Pedí a Ángel que añadiera los apellidos y dejara el teléfono en 9 cifras con +34 opcional, y ya lo ha corregido. |
+| 12/11/2026 | Añadidas en Jira las subtareas que le faltaban a la US-003: programarla (SCRUM-181, Marcos) y validarla (SCRUM-182, yo). La historia pasa de 3 h a 4 h. |
