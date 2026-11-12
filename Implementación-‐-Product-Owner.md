@@ -15,6 +15,8 @@ Las aclaraciones las subo a la especificación de cada historia, en su rama, en 
 
 ## Iteración 1
 
+> **Cambio del 12/11/2026:** en esta iteración pasamos a trabajar por parejas (ver [Organización por parejas (IT-01)](Organización-por-parejas-(IT‐01))). Mis validaciones ya no están dentro de cada historia: ahora están dentro de la **revisión del sprint (SCRUM-158)**, porque se hacen todas al final de la iteración. Mis aclaraciones y mis commits siguen igual.
+
 | Subtarea | Historia | Qué me toca | Aclarar | Validar |
 |---|---|---|---|---|
 | SCRUM-35 | US-001 Registro | Aclarar y validar | Hecho | Pendiente |
@@ -128,3 +130,4 @@ A día 11/11/2026, las ramas de la iteración 1 están creadas pero todavía no 
 | 11/11/2026 | Decidido qué pasa con el correo de una cuenta desactivada en US-001 (pendiente en el diseño de SCRUM-85). Avisado al equipo con un comentario en SCRUM-35. |
 | 12/11/2026 | Revisado el diseño del perfil (SCRUM-93). Pedí a Ángel que añadiera los apellidos y dejara el teléfono en 9 cifras con +34 opcional, y ya lo ha corregido. |
 | 12/11/2026 | Añadidas en Jira las subtareas que le faltaban a la US-003: programarla (SCRUM-181, Marcos) y validarla (SCRUM-182, yo). La historia pasa de 3 h a 4 h. |
+| 12/11/2026 | Pasamos a trabajar por parejas en la IT-01. Mis validaciones (SCRUM-35, 37, 40 y 182) se mueven a la revisión del sprint (SCRUM-158). |
