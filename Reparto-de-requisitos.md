@@ -26,3 +26,5 @@ Hemos dado una épica a cada persona. Así cada uno tiene un bloque de funcional
 | **Total** | | | | **25** | **178** |
 
 En Jira, cada épica y cada historia tiene como persona asignada a su responsable, así que el reparto se puede comprobar filtrando el backlog por persona.
+
+> **Cambio del 12/11/2026:** en la iteración 1 las historias se han asignado en Jira a las parejas que las programan, y no al responsable de la épica. Está explicado en [Organización por parejas (IT-01)](Organización-por-parejas-(IT‐01)). El reparto de esta página sigue valiendo para saber quién revisa y mantiene cada requisito.
