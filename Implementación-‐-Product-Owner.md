@@ -67,6 +67,8 @@ Es la reunión del final del sprint, en la que el equipo enseña lo que ha termi
 
 ## Iteración 2
 
+> **Cambio del 12/11/2026:** esta iteración también se organiza por parejas (ver [Organización por parejas (IT-02)](Organización-por-parejas-(IT‐02))). Mis validaciones están dentro de la **revisión del sprint (SCRUM-162)**, y mis aclaraciones siguen igual: las subiré a cada rama cuando exista.
+
 | Subtarea | Historia | Qué me toca | Aclarar | Validar |
 |---|---|---|---|---|
 | SCRUM-42 | US-004 Recuperar la contraseña | Aclarar y validar | Hecho | Pendiente |
@@ -131,3 +133,4 @@ A día 11/11/2026, las ramas de la iteración 1 están creadas pero todavía no 
 | 12/11/2026 | Revisado el diseño del perfil (SCRUM-93). Pedí a Ángel que añadiera los apellidos y dejara el teléfono en 9 cifras con +34 opcional, y ya lo ha corregido. |
 | 12/11/2026 | Añadidas en Jira las subtareas que le faltaban a la US-003: programarla (SCRUM-181, Marcos) y validarla (SCRUM-182, yo). La historia pasa de 3 h a 4 h. |
 | 12/11/2026 | Pasamos a trabajar por parejas en la IT-01. Mis validaciones (SCRUM-35, 37, 40 y 182) se mueven a la revisión del sprint (SCRUM-158). |
+| 12/11/2026 | La IT-02 también pasa a trabajar por parejas. Mis validaciones (SCRUM-42, 44, 46 y 48) se mueven a la revisión del sprint (SCRUM-162). |
