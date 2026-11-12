@@ -49,6 +49,15 @@ No hemos borrado nada. Lo que ya estaba hecho, con sus commits y sus horas, sigu
 - **Las validaciones del Product Owner** se han movido a la revisión del sprint (SCRUM-158).
 - **Los seguimientos del Scrum Master** que había en cada historia se han convertido en las partes de programación de las parejas, porque ahora cada pareja se organiza sola. El de la US-001, que ya estaba empezado, se ha movido al seguimiento diario (SCRUM-157).
 
+## Subtareas de código y pruebas automáticas
+
+Un poco después, también el 12/11/2026, acordamos dos cosas más:
+
+- **Cada subtarea dentro de una historia es literalmente añadir código**, sin importar el rol. En esta iteración ya era así, porque los diseños los habíamos pasado a la planificación del sprint.
+- **Las pruebas del final son automáticas**: cada prueba se escribe como código y se guarda en el repositorio, como las 26 que hizo Marcos para el registro. Así se pueden repetir siempre que cambie algo.
+
+La prueba del registro (SCRUM-84) se cerró ese mismo día. Raúl confirmó al equipo que la había hecho, y ya estaban las pruebas automáticas de Marcos, que cubren lo que pide la historia.
+
 ## Horas
 
 Cada historia **mantiene las mismas horas** que tenía (12, 6, 4 y 4 h). Lo único que cambia es quién las hace. La única tarea nueva es la integración en `develop` (1 h 30 min), que antes no estaba planificada y hacía falta.
