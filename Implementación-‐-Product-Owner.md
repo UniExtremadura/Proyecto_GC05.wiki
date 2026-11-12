@@ -19,7 +19,7 @@ Las aclaraciones las subo a la especificación de cada historia, en su rama, en 
 
 | Subtarea | Historia | Qué me toca | Aclarar | Validar |
 |---|---|---|---|---|
-| SCRUM-35 | US-001 Registro | Aclarar y validar | Hecho | Pendiente |
+| SCRUM-35 | US-001 Registro | Aclarar y validar | Hecho | Hecho (12/11/2026) |
 | SCRUM-37 | US-002 Inicio de sesión | Validar | No hace falta | Pendiente |
 | SCRUM-182 | US-003 Cierre de sesión | Validar | No hace falta | Pendiente |
 | SCRUM-40 | US-005 Perfil | Aclarar y validar | Hecho | Pendiente |
@@ -35,9 +35,9 @@ Las aclaraciones las subo a la especificación de cada historia, en su rama, en 
 
 **Por qué:** 8 caracteres con letra y número es lo que piden casi todas las webs. Es fácil de recordar y ya no vale una contraseña tan simple como "1234". Con los correos, mucha gente usa su correo personal para todo, y si solo dejáramos los de la UEx podríamos dejar fuera a alguien que ha perdido algo en la facultad.
 
-**Una aclaración más (11/11/2026):** al leer el diseño técnico de Ángel (SCRUM-85) vi que quedaba una duda que era mía: si alguien con una cuenta desactivada puede volver a registrarse con el mismo correo. He decidido que **no**. El registro se rechaza y esa persona tiene que pedir al administrador que le reactive la cuenta. Así nunca hay dos cuentas con el mismo correo, y al reactivarla recupera sus publicaciones y su historial, que se conservan al desactivar (US-024). Lo dejé como comentario en SCRUM-35 para que lo viera el equipo, y lo añadiré a la especificación en el commit de validación.
+**Una aclaración más (11/11/2026):** al leer el diseño técnico de Ángel (SCRUM-85) vi que quedaba una duda que era mía: si alguien con una cuenta desactivada puede volver a registrarse con el mismo correo. He decidido que **no**. El registro se rechaza y esa persona tiene que pedir al administrador que le reactive la cuenta. Así nunca hay dos cuentas con el mismo correo, y al reactivarla recupera sus publicaciones y su historial, que se conservan al desactivar (US-024). Lo dejé como comentario en SCRUM-35 para que lo viera el equipo, y la añadí a la especificación en el commit de validación.
 
-**Qué falta:** validar el registro cuando esté programado y probado.
+**Validación (12/11/2026):** comprobé el registro que programó Marcos (SCRUM-83) y las pruebas automáticas, que pasan todas. La contraseña pide 8 caracteres con letra y número, se acepta cualquier correo válido y no deja registrar un correo que ya tiene cuenta, aunque esté desactivada. Cumple los criterios de aceptación, así que la doy por buena. SCRUM-35 está cerrada y la US-001 terminada.
 
 ### SCRUM-37 · US-002 Inicio de sesión
 
@@ -134,3 +134,4 @@ A día 11/11/2026, las ramas de la iteración 1 están creadas pero todavía no 
 | 12/11/2026 | Añadidas en Jira las subtareas que le faltaban a la US-003: programarla (SCRUM-181, Marcos) y validarla (SCRUM-182, yo). La historia pasa de 3 h a 4 h. |
 | 12/11/2026 | Pasamos a trabajar por parejas en la IT-01. Mis validaciones (SCRUM-35, 37, 40 y 182) se mueven a la revisión del sprint (SCRUM-158). |
 | 12/11/2026 | La IT-02 también pasa a trabajar por parejas. Mis validaciones (SCRUM-42, 44, 46 y 48) se mueven a la revisión del sprint (SCRUM-162). |
+| 12/11/2026 | Validado el registro (US-001), commit de SCRUM-35 (30 min). Añadida a la especificación la aclaración de las cuentas desactivadas. La subtarea queda cerrada. |
