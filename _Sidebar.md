@@ -33,4 +33,4 @@
 * [[Organización por parejas (IT-01)|Organización por parejas (IT‐01)]]
 * [[Organización por parejas (IT-02)|Organización por parejas (IT‐02)]]
 * [[Product Owner (IT-01 e IT-02)|Implementación ‐ Product Owner]]
-* [[DevOps/QA (IT-01 e IT-02) | Informe ]]
+* [[DevOps/QA (IT-01 e IT-02) | Informe IT-01 e IT-02 ]]
