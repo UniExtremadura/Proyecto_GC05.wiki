@@ -511,3 +511,99 @@ Se detectó como principal tarea de mantenimiento la necesidad de mantener sincr
 ### Próxima reunión
 
 La próxima reunión ordinaria tendrá lugar el miércoles 11/11/2026, de 17:30 a 19:30, de forma presencial.
+
+
+## Reunión 07 — Reorganización y seguimiento de las iteraciones
+
+- **Fecha:** 14/11/2026
+- **Hora:** 12:00 - 14:00
+- **Modalidad:** Online (Discord)
+- **Proyecto:** Lost&Found UEx
+
+### Asistentes
+
+- Luis Caballero Breña
+- Marcos Escribano Latorre
+- Samuel Gomes Esteban
+- Ángel Parra García
+- Raúl Rosado Refolio
+
+### Temas tratados
+
+- Reorganización de las subtareas de las User Stories.
+- Distribución del trabajo de acuerdo con la disponibilidad de los integrantes.
+- Revisión de la implementación prevista para las siguientes iteraciones.
+- Decisión sobre la User Story US-007.
+- Retrospectiva de las Iteraciones 1 y 2.
+- Revisión de problemas relacionados con la gestión de ramas de Git.
+- Elaboración de una guía de trabajo con Git.
+- Implementación de integración continua mediante GitHub Actions.
+- Revisión del flujo de trabajo para Pull Requests hacia `develop` y `main`.
+
+### Reorganización de las subtareas
+
+Durante la sesión se revisó la distribución de las subtareas entre los integrantes del equipo.
+
+Se detectó que algunas subtareas tenían implicados a varios integrantes en su implementación, lo que podía dificultar la coordinación y ralentizar el desarrollo.
+
+Por este motivo, se decidió reorganizar las subtareas para reducir el número de integrantes implicados directamente en la implementación de una misma subtarea y agilizar el desarrollo.
+
+La nueva distribución se realizó teniendo en cuenta las horas disponibles de cada integrante y la carga de trabajo prevista para las diferentes iteraciones.
+
+### Decisión sobre la US-007
+
+Se revisó la necesidad de implementar la **US-007**, correspondiente a un método adicional de registro mediante OAuth.
+
+Tras analizar el esfuerzo necesario para su implementación y el valor funcional que aportaría al producto, el equipo decidió no implementarla.
+
+Se considera que esta funcionalidad tiene un carácter adicional y que aporta un valor limitado respecto al resto de funcionalidades previstas, mientras que su implementación requiere un tiempo considerablemente superior al de otras User Stories.
+
+Por tanto, se acuerda considerar la **US-007 como funcionalidad extra opcional y no incluirla en la implementación principal del proyecto**.
+
+### Retrospectiva de las Iteraciones 1 y 2
+
+Durante la sesión se revisaron los problemas e incidencias detectados durante las Iteraciones 1 y 2.
+
+Uno de los principales aspectos identificados estuvo relacionado con la gestión de las ramas de Git y con la necesidad de que todos los integrantes siguieran el mismo flujo de trabajo.
+
+Para evitar nuevos problemas y facilitar el trabajo conjunto, se elaboró una guía sencilla con las instrucciones que debe seguir cada integrante para la creación, actualización, integración y utilización de las ramas, respetando las restricciones establecidas en el enunciado de la práctica.
+
+La guía pretende establecer un procedimiento común para todo el equipo y reducir posibles errores durante las siguientes iteraciones.
+
+### Integración continua
+
+Durante la sesión también se trabajó en la configuración de la integración continua del proyecto mediante **GitHub Actions**.
+
+Se implementó una acción de GitHub destinada a ejecutar las comprobaciones correspondientes cuando se realizan **Pull Requests hacia las ramas `develop` y `main`**.
+
+De esta forma, se pretende detectar errores antes de integrar cambios en las ramas principales y mejorar la calidad y estabilidad del código del proyecto.
+
+### Decisiones tomadas
+
+- Se acuerda reorganizar las subtareas para reducir el número de integrantes implicados en la implementación de una misma subtarea.
+- Se acuerda realizar la distribución de las subtareas teniendo en cuenta las horas disponibles de cada integrante.
+- Se acuerda no implementar la **US-007**, considerándola una funcionalidad extra opcional con una relación coste/valor poco favorable para el proyecto.
+- Se acuerda utilizar una guía común para la gestión de ramas de Git y respetar el flujo de trabajo establecido en el enunciado.
+- Se acuerda utilizar GitHub Actions para realizar comprobaciones automáticas mediante integración continua.
+- Se establece que las comprobaciones de CI se ejecutarán en los Pull Requests dirigidos tanto a `develop` como a `main`.
+
+### Problemas y bloqueos
+
+La reunión presencial prevista para el miércoles 11/11/2026 no pudo celebrarse debido a la cancelación de las clases.
+
+La sesión fue recuperada mediante una reunión online realizada a través de Discord.
+
+Durante la retrospectiva se identificaron problemas relacionados con la gestión de las ramas de Git en las Iteraciones 1 y 2. Estos problemas no impiden continuar con el desarrollo y se ha establecido una guía común para reducir su aparición en las siguientes iteraciones.
+
+### Tareas pendientes
+
+- Aplicar la nueva distribución de subtareas.
+- Continuar con la implementación de las User Stories asignadas.
+- Seguir el flujo de trabajo establecido para la gestión de ramas de Git.
+- Utilizar la nueva configuración de integración continua en los Pull Requests.
+- Continuar realizando el seguimiento del trabajo de la Iteración 3.
+- Revisar el cumplimiento de la Definition of Done de las tareas finalizadas.
+
+### Próxima reunión
+
+La próxima reunión ordinaria tendrá lugar el miércoles 18/11/2026, de 17:30 a 19:30, de forma presencial.
