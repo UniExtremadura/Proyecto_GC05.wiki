@@ -9,8 +9,8 @@ La IT-02 está cerrada en `main`.
 - **Historias:** recuperación de contraseña (US-004), cambio de contraseña (US-006) y publicación de hallazgos (US-008).
 - **Cambio respecto al plan:** US-007 (OAuth) se descartó y la sustituyó US-008. US-009, prevista en la IT-02 según `specs/product/goals.md`, pasó a la IT-03.
 - **Release:** `2f9bf5b` dejó `main` con el mismo contenido que `develop`. Así queda resuelta la [incidencia INC-01](#inc-01-merges-de-la-it-02-en-ramas-equivocadas).
-- **Jira:** todas las tareas están *Finalizada*, pero el sprint IT-02 sigue activo.
-- **Qué queda:** completar el sprint en Jira, proteger las ramas y varios ajustes de documentación (ver [Pendientes](#pendientes)).
+- **Jira:** todas las tareas están *Finalizada* y el sprint IT-02 se completó el 15/11.
+- **Ramas protegidas:** desde el 15/11, `main` y `develop` están protegidas en GitHub, como se acordó tras la [INC-01](#inc-01-merges-de-la-it-02-en-ramas-equivocadas).
 
 ## Estado de las ramas
 
@@ -133,7 +133,7 @@ Todas las subtareas son de Marcos. La historia entró en `develop` en `05c7ce5`.
 
 **Prevención.**
 
-- Proteger `main` y `develop` en GitHub (*Settings → Branches*): PR obligatoria con 1 aprobación, sin poder saltarse la regla.
+- **Hecho el 15/11:** `main` y `develop` protegidas en GitHub con un *ruleset*: todo entra por PR con 1 aprobación, sin poder saltarse la regla.
 - Antes de pulsar *Merge*, comprobar que *base* es `develop` y *compare* es la rama de la historia.
 
 ### INC-09: PR de US-008 mergeada sin una subtarea

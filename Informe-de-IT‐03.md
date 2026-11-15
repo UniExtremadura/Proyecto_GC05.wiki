@@ -82,6 +82,7 @@ Comprobado el 15/11/2026, tras la release.
 
 | Fecha | Decisión | Motivo |
 | --- | --- | --- |
+| 15/11 | Proteger `main` y `develop` en GitHub con un *ruleset*: todo entra por PR con 1 aprobación, sin poder saltarse la regla | Evitar que se repitan merges en ramas equivocadas como la INC-01 (ver [[Informe de IT‐02]]) |
 | 15/11 | Datos privados de los avisos (rasgos y contacto) en una tabla aparte, que el feed nunca consulta | Igual que los rasgos privados de los hallazgos: no se pueden filtrar por error |
 | 14/11 | Paginación de la búsqueda con un corte fijo (instante de la primera página) y orden estable por fecha de publicación e id | Si alguien publica mientras otro pagina, no aparecen duplicados ni se saltan resultados |
 | 14/11 | Fotos públicas de la búsqueda por posición (1-5), solo de hallazgos *Activos*; fotos privadas de US-010 por UUID. Se mantiene la misma forma de URL y la ruta pública cede a la privada si recibe un UUID | Conservar los contratos de las dos historias sin cambiar el cliente |
