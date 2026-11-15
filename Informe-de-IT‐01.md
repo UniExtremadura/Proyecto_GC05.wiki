@@ -75,9 +75,3 @@ Todas están integradas en `develop` y en `main`, sin commits pendientes.
 - Merges desde otras ramas feature en vez de desde `develop`: `7e70694`, `9d68a55` y `0ecc5a7`.
 - `#done` en lugar de `#listo`, y `#time 30` sin unidad.
 
-## Pendientes
-
-- [x] Tareas de la IT-01 (SCRUM-36, 87, 89 y 91): *Finalizada*
-- [x] Completar el sprint IT-01 en Jira (14/11)
-- [ ] Confirmar la aprobación del PO para pedir nombre y apellidos en el registro
-- [ ] Revisar con quien administre Jira por qué `#listo` no transiciona (INC-05)
