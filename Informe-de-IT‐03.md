@@ -98,16 +98,3 @@ Comprobado el 15/11/2026, tras la release.
 | INC-12 | 14/11 | Al integrar US-010 con US-009 había dos rutas `GET /api/hallazgos/:id/imagenes/...` (foto pública por posición y foto privada por UUID); la primera tapaba a la segunda y fallaban 4 pruebas | Cerrada en `87b399f`: la ruta pública cede a la privada cuando recibe un UUID |
 | INC-13 | 15/11 | Una prueba de inicio de sesión superó el límite de 5 s con toda la suite en paralelo (el hash Argon2 es lento a propósito) | Abierta: pasó al repetirla. Si falla en el CI, ampliar su tiempo límite |
 | INC-05 | 15/11 | `#listo` volvió a no transicionar: SCRUM-113 quedó *En curso* (ver [[Informe de IT‐01]]) | Abierta: se cerró a mano |
-
-## Pendientes
-
-- [x] Pruebas de las funcionalidades de la IT-03 (SCRUM-187, Raúl, 3 h)
-- [x] Release `develop` → `main` (`2011388`, 15/11)
-- [x] Integración en `develop` (SCRUM-188, Ángel)
-- [x] Seguimiento diario y retrospectiva (SCRUM-165 y SCRUM-167, Samuel)
-- [ ] Completar el sprint IT-03 en Jira al terminar (18/11)
-- [ ] Registrar en `specs/product/goals.md` (tabla de la línea 186) el traslado de US-009 a la IT-03 y decidir la iteración de US-011 (SCRUM-20)
-- [ ] Añadir centros de ejemplo a `db:seed-dev` para poder probar la selección de centro en US-013
-- [ ] Registrar en Jira las 8 h de SCRUM-114 (INC-10)
-- [ ] Borrar en GitHub las ramas feature ya integradas, incluida la de subtarea `feature/SCRUM-51-US-009-Busqueda`
-- [ ] Corregir en Jira las fechas de la IT-03, que se solapan con la IT-02
