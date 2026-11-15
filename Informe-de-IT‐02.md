@@ -149,14 +149,3 @@ Todas las subtareas son de Marcos. La historia entró en `develop` en `05c7ce5`.
 
 **Prevención.** Antes de aprobar o mergear una PR, revisar en la pestaña *Commits* que están todas las subtareas de la historia. Quien crea la PR comprueba antes `git status` y que tiene la rama subida.
 
-## Pendientes
-
-- [x] Tareas sueltas de QA y validación (SCRUM-42, 48, 95, 98 y 104): *Finalizada* el 15/11
-- [x] Historia y subtareas de US-007: *Finalizada* el 15/11
-- [ ] Completar el sprint IT-02 en Jira, que sigue activo
-- [ ] Proteger `main` y `develop` en GitHub (INC-01)
-- [ ] Anotar en `specs/EP-002/spec.md` la decisión de que cualquier usuario autenticado publica hallazgos (PO)
-- [ ] Corregir la comparación de la fecha del hallazgo en UTC (limitación de US-008)
-- [ ] Registrar el descarte de US-007 y la entrada de US-008 en `specs/product/goals.md` (líneas 185 y 191), en `specs/EP-001/spec.md`, en el ProjectLibre y en el Excel
-- [ ] Reflejar en Jira la asignación real de SCRUM-96 (INC-04)
-- [ ] Ajustes en Jira: título de SCRUM-97 y de SCRUM-196
