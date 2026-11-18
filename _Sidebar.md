@@ -37,3 +37,6 @@
 * [[Informe de IT‐01]]
 * [[Informe de IT‐02]]
 * [[Informe de IT‐03]]
+
+## SonarCloud
+* [[Informe de SonarCloud (Raúl Rosado)]]
