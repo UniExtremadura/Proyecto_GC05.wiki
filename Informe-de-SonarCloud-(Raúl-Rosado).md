@@ -162,6 +162,6 @@ Historial del `develop` del fork:
 
 ## 7. Conclusiones
 
-- Las tres incidencias eran reales y pequeñas, unos 27 minutos de esfuerzo estimado. La más relevante es la S8786: un texto preparado podía hacer que la comprobación del correo tardara segundos en el navegador.
+- Las tres incidencias eran reales y pequeñas. La más relevante es la S8786: un texto preparado podía hacer que la comprobación del correo tardara segundos en el navegador.
 - Limitar el análisis a un componente con `sonar.sources` y `sonar.tests` permite que cada integrante trabaje sobre su parte sin interferir con los demás.
 - El *Automatic Analysis* no mide la cobertura de pruebas. Para medirla habría que analizar desde GitHub Actions y generar el informe con `vitest --coverage`.
