@@ -15,7 +15,7 @@
 - **Componente analizado:** C5 · Avisos de pérdida, ampliado el 25/11 con el código de la IT-04. Son 12 archivos y 1.589 líneas de código.
 - **Incidencias:** se encontraron y corrigieron **5**, todas de fiabilidad y de severidad media, en dos rondas:
   - **Ronda 1 (18/11):** 3 incidencias sobre el componente inicial (691 líneas), corregidas por separado.
-  - **Ronda 2 (25/11):** se actualizó el fork con el `develop` del equipo y se amplió el alcance del análisis. Aparecieron 2 incidencias nuevas, que también se corrigieron.
+  - **Ronda 2 (25/11):** se amplió el alcance del análisis con `MyFindingsPage.jsx` y con el código de avisos de la IT-04. Para tener ese código en el fork, en el mismo commit se hizo un merge del `develop` del equipo. Aparecieron 2 incidencias nuevas, las dos en `MyFindingsPage.jsx`, que también se corrigieron.
 - **Proceso:** cada incidencia se corrigió en el fork, en su propia rama creada desde `develop` y con su PR.
 - **Resultado final:** 0 incidencias abiertas, nota **A** en seguridad, fiabilidad y mantenibilidad, y *quality gate* **Passed**.
 
@@ -121,10 +121,15 @@ El primer análisis válido, del 18/11/2026 a las 18:39 sobre el commit `a980a55
 
 ### 3.2 Análisis de la ampliación (ronda 2)
 
-Para la ronda 2 se hizo un merge del `develop` del equipo, con todo lo de la IT-04, en el `develop` del fork. En el mismo commit se amplió `.sonarcloud.properties`. El análisis del 25/11/2026 a las 17:52, sobre el commit `9bd9547`, subió a 1.589 líneas.
+En la ronda 2 se amplió `.sonarcloud.properties` con dos grupos de archivos:
+
+- **`MyFindingsPage.jsx`**, que ya estaba en el fork desde la IT-03 pero no entraba en el análisis.
+- **Los archivos de avisos de la IT-04** (US-015, US-016 y US-017), que todavía no existían en el fork. Para incluirlos, en el mismo commit (`9bd9547`) se hizo un merge del `develop` del equipo en el `develop` del fork. El merge fue solo del repositorio del equipo al fork; el repositorio del equipo no se modificó.
+
+El análisis del 25/11/2026 a las 17:52, sobre el commit `9bd9547`, subió a 1.589 líneas:
 
 - Las 3 incidencias de la ronda 1 siguieron cerradas.
-- Aparecieron 2 nuevas, las dos en `MyFindingsPage.jsx`:
+- Aparecieron 2 nuevas, las dos en `MyFindingsPage.jsx`. Proceden del código que ya estaba en el fork y aparecieron al incluir ese archivo en el análisis, no por el merge. Los archivos de avisos de la IT-04 no dieron ninguna incidencia.
 
 ![Incidencias nuevas tras ampliar el análisis: dos promesas sin gestionar en MyFindingsPage.jsx (L155 y L164)](images/sonarcloud-raul-incidencias-ampliacion.png)
 
@@ -227,7 +232,7 @@ Historial del `develop` del fork:
 | No se podía hacer público el fork | Un fork de un repositorio privado sigue siendo privado en GitHub | El plan gratuito de SonarCloud analiza también repositorios privados. El proyecto de SonarCloud se dejó público, como pide el guion |
 | La primera corrección se subió y se propuso por PR al repositorio del equipo | La práctica exige trabajar en el fork | Se añadió el fork como remoto (`fork`) y las ramas se subieron allí. La PR del repositorio del equipo no se mergeó |
 | El merge de la primera PR entró en el fork con el título de otra regla (S7773) | Error al escribir el título | Antes de integrar nada más, se rehízo el merge con el título correcto (`705d032`) en el fork |
-| Tras la ronda 1 no quedaban incidencias y hacían falta al menos 5 | El componente inicial era pequeño (691 líneas) | Se actualizó el fork con el `develop` del equipo (IT-04) y se amplió `.sonarcloud.properties` con el código nuevo de avisos y la pantalla Mis hallazgos |
+| Tras la ronda 1 no quedaban incidencias y hacían falta al menos 5 | El componente inicial era pequeño (691 líneas) | Se amplió `.sonarcloud.properties` con la pantalla Mis hallazgos, que dio las 2 incidencias que faltaban, y con el código de avisos de la IT-04, que se trajo al fork con un merge del `develop` del equipo |
 | Al actualizar el fork, la corrección de S8786 se perdía | El equipo había movido la validación del correo a `LostNoticeFields.jsx` con la expresión antigua | En la resolución del merge se tomó la versión del equipo y se volvió a aplicar la corrección en el archivo nuevo |
 | El merge de la PR #4 entró con el título por defecto de GitHub | No se cambió el título al confirmar el merge | Se dejó como estaba, porque ya estaba en `develop`. En este informe se identifica por su número de PR |
 
