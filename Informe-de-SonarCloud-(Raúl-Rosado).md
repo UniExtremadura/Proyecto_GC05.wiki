@@ -1,6 +1,6 @@
 # Informe de la práctica de SonarCloud
 
-**Alumno:** Raúl Rosado Refolio (DevOps/QA) · **Proyecto:** Lost&Found UEx, Grupo GC05 · **Fecha:** 18/11/2026
+**Alumno:** Raúl Rosado Refolio (DevOps/QA) · **Proyecto:** Lost&Found UEx, Grupo GC05 · **Fecha:** 18/11/2026, actualizado el 25/11/2026
 
 ## Enlaces
 
@@ -12,51 +12,71 @@
 
 ## Resumen
 
-- **Componente analizado:** C5 · Avisos de pérdida (US-013 y US-014), 7 archivos y 691 líneas de código.
-- **Análisis inicial:** 3 incidencias abiertas, todas de fiabilidad y de severidad media. Una de ellas también afecta a la mantenibilidad. La fiabilidad tenía nota **C**.
-- **Corrección:** las 3 se corrigieron en el fork, cada una en su propia rama creada desde `develop` y con su PR.
-- **Resultado final:** 0 incidencias abiertas, nota **A** en seguridad, fiabilidad y mantenibilidad, 0 % de duplicación y *quality gate* **Passed**.
+- **Componente analizado:** C5 · Avisos de pérdida, ampliado el 25/11 con el código de la IT-04. Son 12 archivos y 1.589 líneas de código.
+- **Incidencias:** se encontraron y corrigieron **5**, todas de fiabilidad y de severidad media, en dos rondas:
+  - **Ronda 1 (18/11):** 3 incidencias sobre el componente inicial (691 líneas), corregidas por separado.
+  - **Ronda 2 (25/11):** se actualizó el fork con el `develop` del equipo y se amplió el alcance del análisis. Aparecieron 2 incidencias nuevas, que también se corrigieron.
+- **Proceso:** cada incidencia se corrigió en el fork, en su propia rama creada desde `develop` y con su PR.
+- **Resultado final:** 0 incidencias abiertas, nota **A** en seguridad, fiabilidad y mantenibilidad, y *quality gate* **Passed**.
 
-| Métrica | Análisis inicial | Análisis final |
-| --- | ---: | ---: |
-| Líneas de código | 691 | 691 |
-| Seguridad (incidencias / nota) | 0 / A | 0 / A |
-| Fiabilidad (incidencias / nota) | 3 / C | 0 / A |
-| Mantenibilidad (incidencias / nota) | 1 / A | 0 / A |
-| Duplicación | 0,0 % | 0,0 % |
-| Deuda técnica estimada | 27 min | 0 min |
-| *Quality gate* | No calculado (primer análisis) | Passed |
+| Métrica | Inicial (18/11) | Fin ronda 1 (18/11) | Ampliación (25/11) | Final (25/11) |
+| --- | ---: | ---: | ---: | ---: |
+| Archivos analizados | 7 | 7 | 12 | 12 |
+| Líneas de código | 691 | 691 | 1.589 | 1.589 |
+| Seguridad (incidencias / nota) | 0 / A | 0 / A | 0 / A | 0 / A |
+| Fiabilidad (incidencias / nota) | 3 / C | 0 / A | 2 / C | 0 / A |
+| Mantenibilidad (incidencias / nota) | 1 / A | 0 / A | 0 / A | 0 / A |
+| Duplicación | 0,0 % | 0,0 % | 2,6 % | 2,6 % |
+| Esfuerzo estimado de las incidencias abiertas | 27 min | 0 min | 10 min | 0 min |
+| *Quality gate* | No calculado (primer análisis) | Passed | Passed | Passed |
 
 ## 1. Componente analizado
 
 El proyecto se dividió en cinco componentes, uno por integrante. A cada uno le tocó una parte del código que no había programado él, siguiendo la regla de la Definition of Done de que nadie prueba su propio trabajo.
 
-El componente **C5 · Avisos de pérdida** reúne la publicación de avisos (US-013) y su feed (US-014), con servidor y cliente.
+El componente **C5 · Avisos de pérdida** reunía al principio la publicación de avisos (US-013) y su feed (US-014), con servidor y cliente.
 
-| Capa | Archivo |
-| --- | --- |
-| Servidor | `server/src/controllers/avisos.js` |
-| Servidor | `server/src/services/avisos.js` |
-| Servidor | `server/src/repositories/avisos.js` |
-| Servidor | `server/src/validation/avisos.js` |
-| Cliente | `client/src/PublishLostNoticePage.jsx` |
-| Cliente | `client/src/FeedAvisosPage.jsx` |
-| Cliente | `client/src/api/avisos.js` |
+El 25/11, en la ronda 2, se añadió el código de avisos de la IT-04:
+- La búsqueda y los filtros del feed (US-015).
+- La edición de avisos propios (US-016).
+- El cierre de avisos propios (US-017).
+
+También se añadió la pantalla **Mis hallazgos** (US-010), aunque no es de avisos, para ampliar el código analizado y llegar al mínimo de 5 incidencias por integrante.
+
+| Capa | Archivo | Desde |
+| --- | --- | --- |
+| Servidor | `server/src/controllers/avisos.js` | Ronda 1 |
+| Servidor | `server/src/services/avisos.js` | Ronda 1 |
+| Servidor | `server/src/repositories/avisos.js` | Ronda 1 |
+| Servidor | `server/src/validation/avisos.js` | Ronda 1 |
+| Cliente | `client/src/PublishLostNoticePage.jsx` | Ronda 1 |
+| Cliente | `client/src/FeedAvisosPage.jsx` | Ronda 1 |
+| Cliente | `client/src/api/avisos.js` | Ronda 1 |
+| Cliente | `client/src/LostNoticeFields.jsx` | Ronda 2 (US-016) |
+| Cliente | `client/src/EditLostNoticeForm.jsx` | Ronda 2 (US-016) |
+| Cliente | `client/src/MyLostNoticesPage.jsx` | Ronda 2 (US-016) |
+| Cliente | `client/src/CloseNoticesPage.jsx` | Ronda 2 (US-017) |
+| Cliente | `client/src/MyFindingsPage.jsx` | Ronda 2 (US-010) |
 
 Las pruebas del componente (`server/tests/avisos*.test.js` y las `.test.jsx` de esas pantallas) se declararon como código de pruebas, así que no cuentan como código analizado.
 
 ## 2. Configuración
 
 1. **Fork:** fork del repositorio del equipo en la cuenta personal (`Rauul321/Proyecto_GC05`).
-2. **Alcance del análisis:** se creó un archivo `.sonarcloud.properties` en la raíz del fork (commit `a980a55`) que limita el análisis a los 7 archivos del componente. Su contenido está debajo de esta lista.
+2. **Alcance del análisis:** un archivo `.sonarcloud.properties` en la raíz del fork limita el análisis al componente.
+   - Se creó en la ronda 1 (commit `a980a55`).
+   - Se amplió en la ronda 2 (commit `9bd9547`).
+   - Su contenido actual está debajo de esta lista.
 3. **SonarCloud:**
    - Inicio de sesión con GitHub y una organización personal (`rauul321`) en el plan gratuito.
    - Proyecto `Rauul321_Proyecto_GC05`, público como indica el guion.
    - *Automatic Analysis* sobre la rama `develop`, que analiza cada push.
 
-Contenido de `.sonarcloud.properties`:
+Contenido actual de `.sonarcloud.properties`:
 
 ```properties
+# C5 · Avisos de pérdida (Raúl)
+# IT-04: se añaden la búsqueda (US-015), la edición (US-016) y el cierre (US-017) de avisos.
 sonar.sources=\
     server/src/controllers/avisos.js,\
     server/src/services/avisos.js,\
@@ -64,17 +84,28 @@ sonar.sources=\
     server/src/validation/avisos.js,\
     client/src/PublishLostNoticePage.jsx,\
     client/src/FeedAvisosPage.jsx,\
+    client/src/LostNoticeFields.jsx,\
+    client/src/EditLostNoticeForm.jsx,\
+    client/src/MyLostNoticesPage.jsx,\
+    client/src/CloseNoticesPage.jsx,\
+    client/src/MyFindingsPage.jsx,\
     client/src/api/avisos.js
 sonar.tests=\
     server/tests/avisos.test.js,\
     server/tests/avisos.postgres.test.js,\
     client/src/PublishLostNoticePage.test.jsx,\
     client/src/FeedAvisosPage.test.jsx,\
+    client/src/EditLostNoticeForm.test.jsx,\
+    client/src/MyLostNoticesPage.test.jsx,\
+    client/src/CloseNoticesPage.test.jsx,\
+    client/src/MyFindingsPage.test.jsx,\
     client/src/api/avisos.test.jsx
 sonar.sourceEncoding=UTF-8
 ```
 
-## 3. Análisis inicial
+## 3. Análisis
+
+### 3.1 Análisis inicial (ronda 1)
 
 El primer análisis válido, del 18/11/2026 a las 18:39 sobre el commit `a980a55`, dio 3 incidencias:
 
@@ -87,6 +118,20 @@ El primer análisis válido, del 18/11/2026 a las 18:39 sobre el commit `a980a55
 | 1 | `javascript:S9383` · Promesas sin gestionar | `client/src/FeedAvisosPage.jsx:74` | Fiabilidad (media) | 5 min |
 | 2 | `javascript:S7773` · Preferir `Number.NaN` | `server/src/services/avisos.js:28` | Fiabilidad (media) y mantenibilidad (baja) | 2 min |
 | 3 | `javascript:S8786` · Expresión regular con backtracking super-lineal | `client/src/PublishLostNoticePage.jsx:8` | Fiabilidad (media) | 20 min |
+
+### 3.2 Análisis de la ampliación (ronda 2)
+
+Para la ronda 2 se hizo un merge del `develop` del equipo, con todo lo de la IT-04, en el `develop` del fork. En el mismo commit se amplió `.sonarcloud.properties`. El análisis del 25/11/2026 a las 17:52, sobre el commit `9bd9547`, subió a 1.589 líneas.
+
+- Las 3 incidencias de la ronda 1 siguieron cerradas.
+- Aparecieron 2 nuevas, las dos en `MyFindingsPage.jsx`:
+
+![Incidencias nuevas tras ampliar el análisis: dos promesas sin gestionar en MyFindingsPage.jsx (L155 y L164)](images/sonarcloud-raul-incidencias-ampliacion.png)
+
+| # | Regla | Archivo y línea | Calidad afectada | Esfuerzo estimado |
+| --- | --- | --- | --- | ---: |
+| 4 | `javascript:S9383` · Promesas sin gestionar | `client/src/MyFindingsPage.jsx:155` | Fiabilidad (media) | 5 min |
+| 5 | `javascript:S9383` · Promesas sin gestionar | `client/src/MyFindingsPage.jsx:164` | Fiabilidad (media) | 5 min |
 
 ## 4. Corrección de las incidencias
 
@@ -129,20 +174,43 @@ Para cada incidencia se siguió el mismo proceso en el fork:
 - **Pruebas:** `PublishLostNoticePage.test.jsx`, 19/19 correctas. Se añadió un caso nuevo: `contacto@example..com` se rechaza.
 - **Rama:** `bugfix/sonar-S8786-regex-correo`. **Commit:** `d132bb9`. **Merge:** `f613f39`.
 - **Cerrada en SonarCloud:** 18/11 a las 19:11.
+- **Ronda 2:** en la IT-04 el equipo movió esta validación a `client/src/LostNoticeFields.jsx` con la expresión antigua. Al hacer el merge en el fork, la corrección se volvió a aplicar en el archivo nuevo para que la incidencia no reapareciera.
+
+### 4.4 S9383 · Promesa sin gestionar al guardar la edición en Mis hallazgos
+
+- **Problema:** al enviar el formulario de edición de un hallazgo propio, `saveEdit` llamaba a `run(...)`, una función `async`, sin esperar ni marcar como ignorada la promesa.
+- **Corrección:** `run(...)` pasa a ser `void run(...)`, con un comentario. `run` ya captura sus errores con `try/catch/finally`, los muestra en pantalla y, si otra pestaña cambió el estado (409), recarga el detalle. No cambia el comportamiento.
+- **Pruebas:** `MyFindingsPage.test.jsx`, 13/13 correctas.
+- **Rama:** `bugfix/sonar-S9383-mis-hallazgos-editar`. **Commit:** `acbad80`. **Merge:** `b46550f` (PR #4).
+- **Cerrada en SonarCloud:** 25/11 a las 17:57.
+
+### 4.5 S9383 · Promesa sin gestionar al cambiar el estado en Mis hallazgos
+
+- **Problema:** el mismo caso en `saveState`, que guarda el cambio de estado de un hallazgo a Devuelto o Retirado.
+- **Corrección:** `void run(...)`, por el mismo motivo que en la 4.4.
+- **Pruebas:** `MyFindingsPage.test.jsx`, 13/13 correctas.
+- **Rama:** `bugfix/sonar-S9383-mis-hallazgos-estado`. **Commit:** `ecdc635`. **Merge:** `08ac9a7`.
+- **Cerrada en SonarCloud:** 25/11 a las 18:02.
 
 ## 5. Resultado final
 
-Último análisis: 18/11/2026 a las 19:11, sobre el commit `f613f39`.
+Último análisis: 25/11/2026 a las 18:02, sobre el commit `08ac9a7`.
 
-- 0 incidencias abiertas. Las 3 están en estado *Closed (Fixed)*, cerradas por el propio análisis, no a mano.
+- 0 incidencias abiertas. Las 5 están en estado *Closed (Fixed)*, cerradas por el propio análisis, no a mano.
 - Nota **A** en seguridad, fiabilidad y mantenibilidad.
-- 0 *security hotspots*, 0 % de duplicación y 0 minutos de deuda técnica.
+- 0 *security hotspots* y 0 minutos de deuda técnica.
+- Duplicación del 2,6 %, por debajo del límite del *quality gate*.
 - *Quality gate* (*Sonar way*): **Passed**.
 
 Historial del `develop` del fork:
 
 | Commit | Descripción |
 | --- | --- |
+| `08ac9a7` | SonarCloud S9383: corrección de Mis hallazgos (estado) integrada en develop |
+| `ecdc635` | SonarCloud S9383: marcar como ignorada la promesa al cambiar el estado en Mis hallazgos |
+| `b46550f` | Merge pull request #4 from Rauul321/bugfix/sonar-S9383-mis-hallazgos-editar |
+| `acbad80` | SonarCloud S9383: marcar como ignorada la promesa al guardar la edición en Mis hallazgos |
+| `9bd9547` | SonarCloud: develop actualizado con la IT-04 y componente C5 ampliado con la búsqueda, edición y cierre de avisos y la pantalla de mis hallazgos |
 | `f613f39` | SonarCloud S8786: corrección integrada en develop |
 | `d132bb9` | SonarCloud S8786: expresión regular del correo de contacto sin backtracking super-lineal |
 | `75d913d` | SonarCloud S7773: corrección integrada en develop |
@@ -159,9 +227,14 @@ Historial del `develop` del fork:
 | No se podía hacer público el fork | Un fork de un repositorio privado sigue siendo privado en GitHub | El plan gratuito de SonarCloud analiza también repositorios privados. El proyecto de SonarCloud se dejó público, como pide el guion |
 | La primera corrección se subió y se propuso por PR al repositorio del equipo | La práctica exige trabajar en el fork | Se añadió el fork como remoto (`fork`) y las ramas se subieron allí. La PR del repositorio del equipo no se mergeó |
 | El merge de la primera PR entró en el fork con el título de otra regla (S7773) | Error al escribir el título | Antes de integrar nada más, se rehízo el merge con el título correcto (`705d032`) en el fork |
+| Tras la ronda 1 no quedaban incidencias y hacían falta al menos 5 | El componente inicial era pequeño (691 líneas) | Se actualizó el fork con el `develop` del equipo (IT-04) y se amplió `.sonarcloud.properties` con el código nuevo de avisos y la pantalla Mis hallazgos |
+| Al actualizar el fork, la corrección de S8786 se perdía | El equipo había movido la validación del correo a `LostNoticeFields.jsx` con la expresión antigua | En la resolución del merge se tomó la versión del equipo y se volvió a aplicar la corrección en el archivo nuevo |
+| El merge de la PR #4 entró con el título por defecto de GitHub | No se cambió el título al confirmar el merge | Se dejó como estaba, porque ya estaba en `develop`. En este informe se identifica por su número de PR |
 
 ## 7. Conclusiones
 
-- Las tres incidencias eran reales y pequeñas. La más relevante es la S8786: un texto preparado podía hacer que la comprobación del correo tardara segundos en el navegador.
+- Las cinco incidencias eran reales y pequeñas. La más relevante es la S8786: un texto preparado podía hacer que la comprobación del correo tardara segundos en el navegador.
+- Tres de las cinco son de la misma regla (S9383): funciones `async` llamadas desde manejadores de eventos o efectos sin `await`. En todos los casos la función ya trataba sus errores, así que `void` deja clara la intención sin cambiar el comportamiento. Es un patrón que conviene revisar en el resto del cliente.
+- Una corrección se puede perder cuando el código se reorganiza en otra rama, como pasó con S8786. Volver a analizar después de cada integración lo detecta.
 - Limitar el análisis a un componente con `sonar.sources` y `sonar.tests` permite que cada integrante trabaje sobre su parte sin interferir con los demás.
 - El *Automatic Analysis* no mide la cobertura de pruebas. Para medirla habría que analizar desde GitHub Actions y generar el informe con `vitest --coverage`.
