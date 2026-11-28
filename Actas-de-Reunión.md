@@ -607,3 +607,101 @@ Durante la retrospectiva se identificaron problemas relacionados con la gestión
 ### Próxima reunión
 
 La próxima reunión ordinaria tendrá lugar el miércoles 18/11/2026, de 17:30 a 19:30, de forma presencial.
+
+---
+
+## Reunión 08 — Actividad individual del fork y seguimiento de la Iteración 4
+
+- **Fecha:** 18/11/2026
+- **Hora:** 17:30 - 19:30
+- **Modalidad:** Presencial
+- **Proyecto:** Lost&Found UEx
+
+### Asistentes
+
+- Luis Caballero Breña
+- Marcos Escribano Latorre
+- Samuel Gomes Esteban
+- Ángel Parra García
+- Raúl Rosado Refolio
+
+### Temas tratados
+
+- Realización de la actividad individual de GitHub mediante un fork del repositorio del proyecto.
+- Continuación del trabajo de la Iteración 4 (IT-04).
+
+### Trabajo realizado
+
+Durante la primera parte de la sesión se trabajó en la actividad individual de GitHub. Cada integrante utilizó su propio fork del repositorio de Lost&Found UEx para realizar el ejercicio.
+
+También se continuó con el trabajo de la Iteración 4, dando seguimiento a las historias y subtareas asignadas al equipo.
+
+### Problemas y bloqueos
+
+Las dependencias entre subtareas se gestionaron siguiendo el orden de implementación de cada historia. El trabajo que necesitaba una aportación previa se podía retomar conforme el compañero responsable completara su parte.
+
+### Tareas pendientes
+
+- Continuar con las subtareas pendientes de la Iteración 4.
+- Revisar el estado de las historias y las integraciones pendientes al cierre de la iteración.
+- Preparar el seguimiento de las historias previstas para la Iteración 5.
+
+### Próxima reunión
+
+La próxima reunión ordinaria tendrá lugar el miércoles 25/11/2026, de 17:30 a 19:30, de forma presencial.
+
+---
+
+## Reunión 09 — Seguimiento de la Iteración 5
+
+- **Fecha:** 25/11/2026
+- **Hora:** 17:30 - 19:30
+- **Modalidad:** Presencial
+- **Proyecto:** Lost&Found UEx
+
+### Asistentes
+
+- Luis Caballero Breña
+- Marcos Escribano Latorre
+- Samuel Gomes Esteban
+- Ángel Parra García
+- Raúl Rosado Refolio
+
+### Temas tratados
+
+- Seguimiento de las historias y subtareas de la Iteración 5 (IT-05).
+- Gestión de cuentas y roles, y asignación de conserjes a facultades.
+- Revisión de solicitudes de recuperación y notificación de la decisión a la persona solicitante.
+- Orden de implementación e integración de las subtareas relacionadas.
+
+### Estado de la iteración
+
+La Iteración 5, planificada del 23 al 27 de noviembre, incluye las siguientes historias:
+
+- **US-024 (SCRUM-32)** — Gestionar cuentas y roles.
+- **US-025 (SCRUM-33)** — Asignar conserjes a facultades.
+- **US-011 (SCRUM-20)** — Revisión y validación de solicitudes de recuperación.
+- **US-020 (SCRUM-28)** — Notificar la decisión de recuperación.
+
+La creación de solicitudes de recuperación, correspondiente a la **US-018 (SCRUM-26)**, ya estaba integrada en `develop`. Esta funcionalidad sirve de base para consultar y resolver las solicitudes pendientes desde Conserjería.
+
+### Problemas y bloqueos
+
+Las dependencias de la iteración corresponden al orden de implementación de las historias y sus subtareas:
+
+- La asignación de conserjes a facultades (**SCRUM-33**) depende de la gestión de cuentas y roles (**SCRUM-32**).
+- El panel de revisión de Conserjería (**SCRUM-76**) se conecta a la API de revisión y validación (**SCRUM-145**) para consultar las solicitudes y registrar su aprobación o rechazo.
+- El envío de la notificación (**SCRUM-70**) necesita que la aprobación o el rechazo quede registrado y que esté disponible el servicio de correo (**SCRUM-137**).
+
+Estas dependencias se van resolviendo a medida que los responsables completan sus subtareas. Mientras tanto, se puede avanzar en las partes del panel y de la notificación que pueden prepararse con datos de prueba.
+
+### Tareas pendientes
+
+- Continuar con la implementación de la gestión de cuentas y roles y la asignación de conserjes a facultades.
+- Conectar el panel de Conserjería con la API de revisión cuando esté disponible y comprobar el acceso por facultad.
+- Preparar las pruebas de notificación y verificar el envío cuando estén disponibles la API de revisión y el servicio de correo.
+- Realizar las pruebas de las funcionalidades de IT-05 y revisar su integración en `develop`.
+
+### Próxima reunión
+
+La próxima reunión ordinaria tendrá lugar el miércoles 02/12/2026, de 17:30 a 19:30, de forma presencial, durante la Iteración 6.
