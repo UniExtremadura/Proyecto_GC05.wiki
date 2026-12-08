@@ -143,8 +143,8 @@ Además hay un panel de texto con la descripción del servicio.
 | Tarea | Responsable |
 |---|---|
 | Cuenta y stack de Grafana Cloud, token y configuración del `.env` | Raúl Rosado |
-| Instrumentación (`start:otel`, `monitoring/otel.mjs`) y script de tráfico | Raúl Rosado |
-| Diseño del Dashboard, consultas y exportación del JSON | Raúl Rosado |
+| Instrumentación (`start:otel`, `monitoring/otel.mjs`) y script de tráfico | Raúl Rosado con Claude AI |
+| Diseño del Dashboard, consultas y exportación del JSON | Todo el grupo durante la práctica |
 | Publicación del Dashboard, capturas y página de la wiki | Raúl Rosado |
 | Invitación del grupo al stack | Raúl Rosado |
 | Regenerar tráfico antes de la corrección | Cualquier miembro, con `npm run start:otel` y `npm run trafico` |
