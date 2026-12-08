@@ -40,3 +40,6 @@
 
 ## SonarCloud
 * [[Informe de SonarCloud (Raúl Rosado)]]
+
+## Monitorización
+* [[Monitorización con Grafana Cloud|Práctica 5 · Monitorización con Grafana Cloud]]
